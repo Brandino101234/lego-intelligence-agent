@@ -15,19 +15,19 @@
     "sets": 6
   },
   "Botanicals": {
-    "bytes": 2263513,
+    "bytes": 2138295,
     "file": "downloads/retiring-theme-botanicals.zip",
-    "sets": 27
-  },
-  "BrickHeadz": {
-    "bytes": 1646038,
-    "file": "downloads/retiring-theme-brickheadz.zip",
     "sets": 25
   },
+  "BrickHeadz": {
+    "bytes": 1581355,
+    "file": "downloads/retiring-theme-brickheadz.zip",
+    "sets": 24
+  },
   "City": {
-    "bytes": 4466670,
+    "bytes": 4407239,
     "file": "downloads/retiring-theme-city.zip",
-    "sets": 63
+    "sets": 62
   },
   "Classic": {
     "bytes": 820128,
@@ -50,14 +50,14 @@
     "sets": 7
   },
   "Disney": {
-    "bytes": 3711063,
+    "bytes": 3510263,
     "file": "downloads/retiring-theme-disney.zip",
-    "sets": 44
+    "sets": 43
   },
   "Duplo": {
-    "bytes": 3789600,
+    "bytes": 3724844,
     "file": "downloads/retiring-theme-duplo.zip",
-    "sets": 47
+    "sets": 46
   },
   "Editions": {
     "bytes": 2114524,
@@ -120,9 +120,9 @@
     "sets": 14
   },
   "Marvel": {
-    "bytes": 2768437,
+    "bytes": 2861211,
     "file": "downloads/retiring-theme-marvel.zip",
-    "sets": 30
+    "sets": 31
   },
   "Minecraft": {
     "bytes": 2170723,
@@ -190,9 +190,9 @@
     "sets": 1
   },
   "Wednesday": {
-    "bytes": 174504,
+    "bytes": 249526,
     "file": "downloads/retiring-theme-wednesday.zip",
-    "sets": 2
+    "sets": 3
   },
   "Wicked": {
     "bytes": 878030,
