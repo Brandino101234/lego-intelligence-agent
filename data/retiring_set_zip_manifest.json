@@ -1903,10 +1903,6 @@
     "bytes": 86087,
     "file": "downloads/retiring-set-60463.zip"
   },
-  "60465": {
-    "bytes": 60543,
-    "file": "downloads/retiring-set-60465.zip"
-  },
   "60466": {
     "bytes": 67773,
     "file": "downloads/retiring-set-60466.zip"
@@ -2254,6 +2250,10 @@
   "71872": {
     "bytes": 145992,
     "file": "downloads/retiring-set-71872.zip"
+  },
+  "71873": {
+    "bytes": 90362,
+    "file": "downloads/retiring-set-71873.zip"
   },
   "71875": {
     "bytes": 105493,
@@ -2826,10 +2826,6 @@
   "76424": {
     "bytes": 54402,
     "file": "downloads/retiring-set-76424.zip"
-  },
-  "76442": {
-    "bytes": 86489,
-    "file": "downloads/retiring-set-76442.zip"
   },
   "76444": {
     "bytes": 70713,

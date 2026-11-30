@@ -414,5 +414,25 @@
     "name": "Christmas Craft Set",
     "timestamp": "2026-11-27T14:24:42",
     "type": "gwp_ended"
+  },
+  {
+    "end_date": null,
+    "gwp_code": "30718",
+    "name": "Cataclaws Snow Adventure",
+    "qualifying_text": "Spend over $50 to unlock this gift",
+    "timestamp": "2026-11-30T18:08:15",
+    "type": "gwp_started"
+  },
+  {
+    "gwp_code": "40914",
+    "name": "Retro Jukebox",
+    "timestamp": "2026-11-30T18:08:15",
+    "type": "gwp_ended"
+  },
+  {
+    "gwp_code": "40918",
+    "name": "Winter Snow Globe",
+    "timestamp": "2026-11-30T18:08:15",
+    "type": "gwp_ended"
   }
 ]

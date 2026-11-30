@@ -1,32 +1,22 @@
 {
-  "40888": {
+  "30718": {
     "end_date": null,
     "end_date_raw": "11/30/2026",
+    "gwp_code": "30718",
+    "image": "https://www.lego.com/cdn/cs/set/assets/blt0ff979f10bbb9ef2/bltb77872b9af1fbb36-30718_Prod_en-gb.png",
+    "insiders_only": false,
+    "name": "Cataclaws Snow Adventure",
+    "qualifying_text": "Spend over $50 to unlock this gift",
+    "url": "https://www.lego.com/en-us/search?q=30718"
+  },
+  "40888": {
+    "end_date": null,
+    "end_date_raw": "12/08/2026",
     "gwp_code": "40888",
     "image": "https://www.lego.com/cdn/cs/set/assets/blt6831b408d7d78153/40888_Prod.png",
     "insiders_only": false,
     "name": "Godzilla Logo & Footprint",
     "qualifying_text": "Unlock when purchasing Godzilla",
     "url": "https://www.lego.com/en-us/search?q=40888"
-  },
-  "40914": {
-    "end_date": null,
-    "end_date_raw": "11/29/2026",
-    "gwp_code": "40914",
-    "image": "https://www.lego.com/cdn/cs/set/assets/blt70a3703e9545fc85/bltb507f856df3183be-40914_Prod_en-gb.png",
-    "insiders_only": false,
-    "name": "Retro Jukebox",
-    "qualifying_text": "Spend over $250 to unlock this gift",
-    "url": "https://www.lego.com/en-us/search?q=40914"
-  },
-  "40918": {
-    "end_date": null,
-    "end_date_raw": "11/29/2026",
-    "gwp_code": "40918",
-    "image": "https://www.lego.com/cdn/cs/set/assets/blt0027a4b5a3cc34c4/bltbe65e7531c7c5249-40918_Prod_en-gb.png",
-    "insiders_only": false,
-    "name": "Winter Snow Globe",
-    "qualifying_text": "Spend over $170 to unlock this gift",
-    "url": "https://www.lego.com/en-us/search?q=40918"
   }
 }

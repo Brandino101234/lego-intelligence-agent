@@ -1522,5 +1522,13 @@
     "theme": "Ideas",
     "timestamp": "2026-11-27T14:24:25",
     "type": "removed_from_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "Cole vs. Evil Cole Spinner",
+    "set_num": "71873",
+    "theme": null,
+    "timestamp": "2026-11-30T18:08:02",
+    "type": "added_to_calendar"
   }
 ]
