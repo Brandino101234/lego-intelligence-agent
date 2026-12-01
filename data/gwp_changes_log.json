@@ -434,5 +434,11 @@
     "name": "Winter Snow Globe",
     "timestamp": "2026-11-30T18:08:15",
     "type": "gwp_ended"
+  },
+  {
+    "gwp_code": "30718",
+    "name": "Cataclaws Snow Adventure",
+    "timestamp": "2026-12-01T05:32:22",
+    "type": "gwp_ended"
   }
 ]

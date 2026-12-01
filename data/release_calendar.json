@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:08:02",
+  "generated_at": "2026-12-01T05:32:11",
   "months": {
     "2027-01": [
       {
@@ -158,6 +158,37 @@
         "set_num": "11532",
         "theme": "Botanicals",
         "url": "https://www.lego.com/en-us/product/buttercup-flowers-11532"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltb11fc03a2b2269cb/blt47f8b0271a500010-34103_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt97ec4b2033158313/blt47f8b0271a500010-34103_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt214a036eb606d02f/blt47f8b0271a500010-34103_WEB_PRI_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt4642cd5a15d81303/blt47f8b0271a500010-34103_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltaefa5709de4031e5/blt47f8b0271a500010-34103_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltd5b4ea2444bbcf8c/blt47f8b0271a500010-34103_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt9a0aa8927af6a8ee/blt47f8b0271a500010-34103_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt157df16cd77cbbb2/blt47f8b0271a500010-34103_Lifestyle_Cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt8b543a89cfd8cf51/blt47f8b0271a500010-34103_Lifestyle_Cons_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt23ee7a547aad0950/blt47f8b0271a500010-34103_Lifestyle_Cons_03.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltfa66256b04d704ab/blt47f8b0271a500010-34103_Lifestyle_Cons_05.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltc34a7a2c4c60d739/blt47f8b0271a500010-34103_Lifestyle_Build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt4670ecc9fafa5fc2/blt47f8b0271a500010-34103_Lifestyle_Envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltf7abadd417f782d5/blt47f8b0271a500010-34103_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt101a0c75fae9e048/blt47f8b0271a500010-34103_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Charlii – Trendy Cat",
+        "pieces": 135,
+        "price": "$19.99",
+        "set_num": "34103",
+        "theme": null,
+        "url": "https://www.lego.com/en-us/product/charlii-trendy-cat-34103"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
@@ -855,6 +886,37 @@
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
         "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltce53c5e8e38f121d/blt62806992892d0d54-34101_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt9865b4613ed7797b/blt62806992892d0d54-34101_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltf39c25f31292db85/blt62806992892d0d54-34101_WEB_PRI_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt6d6bf9bec14d2b19/blt62806992892d0d54-34101_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blta528605514bf03fb/blt62806992892d0d54-34101_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt6417374e1113df2a/blt62806992892d0d54-34101_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt12e95a16c841f314/blt62806992892d0d54-34101_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltcd32d7d5d76ff956/blt62806992892d0d54-34101_Lifestyle_Cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7aba549ff926baeb/blt62806992892d0d54-34101_Lifestyle_Cons_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt6ecf87ea57695800/blt62806992892d0d54-34101_Lifestyle_Cons_03.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt384ac0f2cfb4c4eb/blt62806992892d0d54-34101_Lifestyle_Cons_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt92c0c91aa68a4157/blt62806992892d0d54-34101_Lifestyle_Build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blta21b36cc4c6b730b/blt62806992892d0d54-34101_Lifestyle_Envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt6a2c450e1f8bf450/blt62806992892d0d54-34101_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/bltc2407b0c19ab19e0/blt62806992892d0d54-34101_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Melodii - Music Unicorn",
+        "pieces": 146,
+        "price": "$19.99",
+        "set_num": "34101",
+        "theme": null,
+        "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/blt5eab7b308e58ec3a/blt1fd0090ce46ce34b-75470_Prod.png",
           "https://www.lego.com/cdn/cs/set/assets/blta1c92b80da0e1ee8/blt1fd0090ce46ce34b-75470_boxprod_v39_en-us.png",
           "https://www.lego.com/cdn/cs/set/assets/blt0424dbdf3d1e363c/blt1fd0090ce46ce34b-75470_WEB_PRI_NOBG.png",
@@ -1152,6 +1214,37 @@
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
         "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blteac49a829c061170/blt8b25f8ae5ae94ee7-34106_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltec8ebf562d6c9ad9/blt8b25f8ae5ae94ee7-34106_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltde82ba96352e2cdd/blt8b25f8ae5ae94ee7-34106_WEB_PRI_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltb5ce2f73f1bee496/blt8b25f8ae5ae94ee7-34106_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt7202a75bbce8388e/blt8b25f8ae5ae94ee7-34106_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt738235d74ca17b99/blt8b25f8ae5ae94ee7-34106_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5d2ff39bd12f5b61/blt8b25f8ae5ae94ee7-34106_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt21b69ceded1643be/blt8b25f8ae5ae94ee7-34106_Lifestyle_Cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltb551d7da6943663b/blt8b25f8ae5ae94ee7-34106_Lifestyle_Cons_03.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blte7f1cb6581cf7b16/blt8b25f8ae5ae94ee7-34106_Lifestyle_Cons_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt4a74f51023a134c8/blt8b25f8ae5ae94ee7-34106_Lifestyle_Cons_05.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt95c7aea3d83244bd/blt8b25f8ae5ae94ee7-34106_Lifestyle_Build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt451b4fb077ea124d/blt8b25f8ae5ae94ee7-34106_Lifestyle_Envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt0674bbd142765557/blt8b25f8ae5ae94ee7-34106_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt44ac41f497fdb6bf/blt8b25f8ae5ae94ee7-34106_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Spriinkles - Birthday Party Elephant",
+        "pieces": 149,
+        "price": "$19.99",
+        "set_num": "34106",
+        "theme": null,
+        "url": "https://www.lego.com/en-us/product/spriinkles-birthday-party-elephant-34106"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/bltda5dadd462df4c7c/blt55584f2376fd0e89-75495_Prod.png",
           "https://www.lego.com/cdn/cs/set/assets/blt0e9ccc548d18dbaf/blt55584f2376fd0e89-75495_boxprod_v29_en-us.png",
           "https://www.lego.com/cdn/cs/set/assets/bltb4e40074dfefcacf/blt55584f2376fd0e89-75495_WEB_PRI_NOBG.png",
@@ -1171,6 +1264,22 @@
         "set_num": "75495",
         "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/stormtrooper-concept-art-helmet-75495"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [],
+        "image": "https://www.lego.com/cdn/cs/set/assets/?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Sunnii – Flower Bunny",
+        "pieces": 146,
+        "price": "$19.99",
+        "set_num": "34102",
+        "theme": null,
+        "url": "https://www.lego.com/en-us/product/sunnii-flower-bunny-34102"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
@@ -1204,6 +1313,37 @@
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
         "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blta917b36e80248332/blt3878e7e06f109ec6-34104_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltf34e3435bb591ba8/blt3878e7e06f109ec6-34104_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blteaaf74859994bef4/blt3878e7e06f109ec6-34104_WEB_PRI_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt23ea9ee199915a3c/blt3878e7e06f109ec6-34104_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt9574ff283d04e4c3/blt3878e7e06f109ec6-34104_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt9daf6ee9a024f10d/blt3878e7e06f109ec6-34104_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltf84284430e77ca63/blt3878e7e06f109ec6-34104_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltda85bfcefe602078/blt3878e7e06f109ec6-34104_Lifestyle_Cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt00f1bdcba8688924/blt3878e7e06f109ec6-34104_Lifestyle_Cons_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt519ea6ab8e861f19/blt3878e7e06f109ec6-34104_Lifestyle_Cons_03.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt2f0cb5ee0c5dbefb/blt3878e7e06f109ec6-34104_Lifestyle_Cons_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt91c1a8fa9c5d2f1a/blt3878e7e06f109ec6-34104_Lifestyle_Build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt9d9d6aeed2965181/blt3878e7e06f109ec6-34104_Lifestyle_Envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt4051083eae45ea22/blt3878e7e06f109ec6-34104_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/bltfaee63c489259c57/blt3878e7e06f109ec6-34104_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Swiftii - Adventure Puppy",
+        "pieces": 137,
+        "price": "$19.99",
+        "set_num": "34104",
+        "theme": null,
+        "url": "https://www.lego.com/en-us/product/swiftii-adventure-puppy-34104"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/blte73f34a420842bb4/67012_Prod.png",
           "https://www.lego.com/cdn/cs/set/assets/blt60ba704a85a76d5e/67012_Prod.png",
           "https://www.lego.com/cdn/cs/set/assets/blt52f56507efac4722/bltd2cfb4ed7628df47-67012_WEB_SEC01_NOBG.png",
@@ -1227,7 +1367,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Batman™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -1288,7 +1428,7 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Minifigures",
+        "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
       },
       {
@@ -1323,6 +1463,35 @@
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltde0c011a08602dd1/bltb72bb39f0b6ec6e8-34105_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt110b1fd144e067cb/bltb72bb39f0b6ec6e8-34105_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blta1567e7ea38b575f/bltb72bb39f0b6ec6e8-34105_WEB_PRI_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt794d338608caf63d/bltb72bb39f0b6ec6e8-34105_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt41cce72fd84d9ae9/bltb72bb39f0b6ec6e8-34105_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltac16e2faca82a21c/bltb72bb39f0b6ec6e8-34105_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt9e01deaaf269a4d8/bltb72bb39f0b6ec6e8-34105_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltb779bf3280e8e67f/bltb72bb39f0b6ec6e8-34105_Lifestyle_cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltc0dbad64ec86b2ca/bltb72bb39f0b6ec6e8-34105_Lifestyle_cons_2.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7e591ec71d315233/bltb72bb39f0b6ec6e8-34105_Lifestyle_build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt04fff7d9a3d86e16/bltb72bb39f0b6ec6e8-34105_Lifestyle_envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blte0053fda02593171/bltb72bb39f0b6ec6e8-34105_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt413fb35a41929b7e/bltb72bb39f0b6ec6e8-34105_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Yummii - Picnic Panda",
+        "pieces": 139,
+        "price": "$19.99",
+        "set_num": "34105",
+        "theme": null,
+        "url": "https://www.lego.com/en-us/product/yummii-picnic-panda-34105"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 4, 2027",
         "future_gwp": null,
         "gallery_images": [],
@@ -1334,7 +1503,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Art",
+        "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
