@@ -1,9 +1,9 @@
 {
   "2027-01": {
-    "bytes": 60514223,
+    "bytes": 74532541,
     "file": "downloads/2027-01.zip",
-    "images": 638,
-    "sets": 52
+    "images": 781,
+    "sets": 62
   },
   "2027-02": {
     "bytes": 1014251,
@@ -12,9 +12,15 @@
     "sets": 1
   },
   "2027-03": {
-    "bytes": 7423219,
+    "bytes": 9108183,
     "file": "downloads/2027-03.zip",
-    "images": 71,
-    "sets": 11
+    "images": 88,
+    "sets": 15
+  },
+  "2027-04": {
+    "bytes": 873214,
+    "file": "downloads/2027-04.zip",
+    "images": 8,
+    "sets": 1
   }
 }

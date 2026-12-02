@@ -8,5 +8,15 @@
     "name": "Godzilla Logo & Footprint",
     "qualifying_text": "Unlock when purchasing Godzilla",
     "url": "https://www.lego.com/en-us/search?q=40888"
+  },
+  "40903": {
+    "end_date": null,
+    "end_date_raw": "12/08/2026",
+    "gwp_code": "40903",
+    "image": "https://www.lego.com/cdn/cs/set/assets/blt6c96b03576bbadc8/blt4cc4a0c0e4a50716-40903_Prod_en-gb.png",
+    "insiders_only": false,
+    "name": "Mini Poinsettias",
+    "qualifying_text": "Spend over $150 to unlock this gift",
+    "url": "https://www.lego.com/en-us/search?q=40903"
   }
 }

@@ -1578,5 +1578,117 @@
     "theme": null,
     "timestamp": "2026-12-01T05:32:11",
     "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "Dune: Shai-Hulud - Sandworm of Arrakis",
+    "set_num": "11392",
+    "theme": "LEGO® Icons",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "Epic Battle: Spider-Man vs. Green Goblin",
+    "set_num": "67004",
+    "theme": "Marvel",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "F1® Alpine & Cadillac Race Cars",
+    "set_num": "60526",
+    "theme": "City",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "F1® Driver with Mercedes-AMG Race Car",
+    "set_num": "60530",
+    "theme": "City",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "F1® Pit Wall & Williams & Aston Martin F1® Race Cars",
+    "set_num": "60527",
+    "theme": "City",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "F1® Truck with RB22, VCARB & Haas F1® Race Cars",
+    "set_num": "60528",
+    "theme": "City",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "Scarlet Spider Mech vs. Lasher",
+    "set_num": "67002",
+    "theme": "Marvel",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "Spider-Man 3 Logo: 2in1",
+    "set_num": "67022",
+    "theme": "Marvel",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "Spider-Man vs. Demogoblin",
+    "set_num": "67001",
+    "theme": "Marvel",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-03",
+    "name": "BMW M 1000 RR Motorcycle",
+    "set_num": "42250",
+    "theme": "Technic™",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-03",
+    "name": "Blue Helicopter",
+    "set_num": "42245",
+    "theme": "Technic™",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-03",
+    "name": "Monster Jam™ Grave Digger™ Wheelie",
+    "set_num": "42249",
+    "theme": "Technic™",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-03",
+    "name": "Oni Demon Mech",
+    "set_num": "71887",
+    "theme": "NINJAGO®",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
+  },
+  {
+    "month": "2027-04",
+    "name": "F1® Collectible Race Cars Series 2",
+    "set_num": "71055",
+    "theme": "Technic™",
+    "timestamp": "2026-12-02T02:32:10",
+    "type": "added_to_calendar"
   }
 ]

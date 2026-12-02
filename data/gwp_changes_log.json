@@ -440,5 +440,13 @@
     "name": "Cataclaws Snow Adventure",
     "timestamp": "2026-12-01T05:32:22",
     "type": "gwp_ended"
+  },
+  {
+    "end_date": null,
+    "gwp_code": "40903",
+    "name": "Mini Poinsettias",
+    "qualifying_text": "Spend over $150 to unlock this gift",
+    "timestamp": "2026-12-02T02:32:23",
+    "type": "gwp_started"
   }
 ]
