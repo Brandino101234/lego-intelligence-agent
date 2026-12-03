@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:22:41",
+  "generated_at": "2026-12-03T16:35:03",
   "months": {
     "2027-01": [
       {
@@ -1139,7 +1139,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -1405,6 +1405,47 @@
         "set_num": "11094",
         "theme": "DUPLO®",
         "url": "https://www.lego.com/en-us/product/farm-animals-at-the-barn-with-tractor-11094"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltcabb8ada33465afb/blt4f7bd136473578c7-42248_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5b1d990b3877f714/blt4f7bd136473578c7-42248_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt9915db2c8f0a00d1/blt4f7bd136473578c7-42248_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt1de14a0c382686d6/blt4f7bd136473578c7-42248_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt8afa42dfec973c13/blt4f7bd136473578c7-42248_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltff75f5b646f0b62b/blt4f7bd136473578c7-42248_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt8bb85c8c2644427b/blt4f7bd136473578c7-42248_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltd78cc115340d66d4/blt4f7bd136473578c7-42248_Lifestyle_Cons_01.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt5394680a153ea4f4/blt4f7bd136473578c7-42248_Lifestyle_Cons_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt3fd5414026c0a567/blt4f7bd136473578c7-42248_Lifestyle_Build_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blta8cca601d1a96180/blt4f7bd136473578c7-42248_Lifestyle_Build_05.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt1db05dfcd242e777/blt4f7bd136473578c7-42248_Lifestyle_Build_06.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blta1185f36bf25affc/blt4f7bd136473578c7-42248_Lifestyle_Build_08.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt96d6ac0a2fc28395/blt4f7bd136473578c7-42248_Lifestyle_Build_09.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7f84fb8b1b4907f6/blt4f7bd136473578c7-42248_Lifestyle_Build_10.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt199100dd0f936152/blt4f7bd136473578c7-42248_Lifestyle_Envr_01.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt224c903d909619ac/blt4f7bd136473578c7-42248_Lifestyle_Envr_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt5ead97ba28f6d8df/blt4f7bd136473578c7-42248_Lifestyle_Envr_03.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt95605ef8c9f7438e/blt4f7bd136473578c7-42248_AID272GL60eb1843_16x9_PR_photos_B0002966.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt6d8129dad572b89e/blt4f7bd136473578c7-42248_AID272GL60eb1843_16x9_PR_photos_B0002923.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt9f968c05c07eb6bb/blt4f7bd136473578c7-42248_AID272GL60eb1843_16x9_PR_photos_B0003048.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt03dfad12df07af05/blt4f7bd136473578c7-42248_AID272GL60eb1843_16x9_PR_photos_B0003598.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blteb3082e58c5d4328/blt4f7bd136473578c7-42248_AID272GL60eb1843_16x9_PR_photos_B0002877.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltc12b20d599a36487/blt4f7bd136473578c7-42248_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt50ebd32a24448a77/blt4f7bd136473578c7-42248_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": true,
+        "insiders_early_access_text": "Join LEGO® Insiders today and get early access to this marvel of engineering on 1/1.",
+        "launch_date": "2027-01-01",
+        "name": "Ferrari F80 Car",
+        "pieces": 2689,
+        "price": "$269.99",
+        "set_num": "42248",
+        "theme": "Technic™",
+        "url": "https://www.lego.com/en-us/product/ferrari-f80-car-42248"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
@@ -1979,8 +2020,8 @@
         "url": "https://www.lego.com/en-us/product/high-speed-electric-passenger-train-60536"
       },
       {
-        "availability_status": "B_COMING_SOON_AT_DATE",
-        "availability_text": "Coming soon on January 1, 2027",
+        "availability_status": "A_PRE_ORDER_FOR_DATE",
+        "availability_text": "Pre-order this item today, it will ship from January 1, 2027",
         "future_gwp": null,
         "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/bltb25b511a6e7a4dfe/blt6e5340cbfb03d74d-76487_Prod.png",
@@ -2061,7 +2102,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "Disney™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -2378,7 +2419,7 @@
         "pieces": 280,
         "price": "$29.99",
         "set_num": "77280",
-        "theme": "Technic™",
+        "theme": "Speed Champions",
         "url": "https://www.lego.com/en-us/product/lamborghini-fenomeno-super-sports-car-77280"
       },
       {
@@ -3270,7 +3311,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "Disney™",
+        "theme": "DUPLO®",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -4007,7 +4048,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Batman™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4217,7 +4258,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4273,7 +4314,7 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Star Wars™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
       },
       {
@@ -4924,7 +4965,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Technic™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
