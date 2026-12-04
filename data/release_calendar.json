@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:35:03",
+  "generated_at": "2026-12-04T06:09:53",
   "months": {
     "2027-01": [
       {
@@ -1859,7 +1859,7 @@
         "pieces": 380,
         "price": "$24.99",
         "set_num": "40992",
-        "theme": "Harry Potter™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/harry-draco-and-hagrid-figures-40992"
       },
       {
@@ -4048,7 +4048,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Art",
+        "theme": "DC",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4314,7 +4314,7 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Minifigures",
+        "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
       },
       {
@@ -4509,7 +4509,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -4518,7 +4518,6 @@
         "future_gwp": null,
         "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/bltd6a4a09122643622/blte88d6e537681ce86-11519_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltc56393fa675970ba/blte88d6e537681ce86-11519_Box1_v29.png",
           "https://www.lego.com/cdn/cs/set/assets/bltdd9267ceab38a304/blte88d6e537681ce86-11519_Lifestyle_Envr_02.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blt29c41f8ae95c6ea8/blte88d6e537681ce86-11519_WEB_SEC02_NOBG.png",
           "https://www.lego.com/cdn/cs/set/assets/bltd4a06eb22a68e2f5/blte88d6e537681ce86-11519_WEB_SEC03_NOBG.png",
@@ -4528,8 +4527,7 @@
           "https://www.lego.com/cdn/cs/set/assets/blt9ef03b3a8cad0081/blte88d6e537681ce86-11519_Lifestyle_Build_06.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blt35adb0b2be419180/blte88d6e537681ce86-11519_Lifestyle_Build_05.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blt0065013583e1ec87/blte88d6e537681ce86-11519_Lifestyle_Build_04.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/bltfdc8b4bc401f2844/blte88d6e537681ce86-11519_Lifestyle_Envr_04.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt1194209e969cdfd9/blte88d6e537681ce86-11519_Box5_v29.png"
+          "https://www.lego.com/cdn/cs/set/assets/bltfdc8b4bc401f2844/blte88d6e537681ce86-11519_Lifestyle_Envr_04.jpg"
         ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt40c7203f71f6193b/blte88d6e537681ce86-11519_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": true,
@@ -4965,7 +4963,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Minifigures",
+        "theme": "Technic™",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
