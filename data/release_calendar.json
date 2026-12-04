@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:09:53",
+  "generated_at": "2026-12-04T13:45:20",
   "months": {
     "2027-01": [
       {
@@ -350,7 +350,7 @@
         "pieces": 482,
         "price": "$39.99",
         "set_num": "40994",
-        "theme": "DC",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/batman-figures-10th-anniversary-40994"
       },
       {
@@ -615,7 +615,7 @@
         "pieces": 135,
         "price": "$19.99",
         "set_num": "34103",
-        "theme": "Other",
+        "theme": null,
         "url": "https://www.lego.com/en-us/product/charlii-trendy-cat-34103"
       },
       {
@@ -1859,7 +1859,7 @@
         "pieces": 380,
         "price": "$24.99",
         "set_num": "40992",
-        "theme": "BrickHeadz",
+        "theme": "Harry Potter™",
         "url": "https://www.lego.com/en-us/product/harry-draco-and-hagrid-figures-40992"
       },
       {
@@ -3311,7 +3311,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "DUPLO®",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -3752,7 +3752,7 @@
         "pieces": 149,
         "price": "$19.99",
         "set_num": "34106",
-        "theme": "Other",
+        "theme": null,
         "url": "https://www.lego.com/en-us/product/spriinkles-birthday-party-elephant-34106"
       },
       {
@@ -3839,7 +3839,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34102",
-        "theme": "Other",
+        "theme": null,
         "url": "https://www.lego.com/en-us/product/sunnii-flower-bunny-34102"
       },
       {
@@ -3897,7 +3897,7 @@
         "pieces": 137,
         "price": "$19.99",
         "set_num": "34104",
-        "theme": "Other",
+        "theme": null,
         "url": "https://www.lego.com/en-us/product/swiftii-adventure-puppy-34104"
       },
       {
@@ -4048,7 +4048,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "DC",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4258,7 +4258,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4286,7 +4286,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4405,7 +4405,7 @@
         "pieces": 139,
         "price": "$19.99",
         "set_num": "34105",
-        "theme": "Other",
+        "theme": null,
         "url": "https://www.lego.com/en-us/product/yummii-picnic-panda-34105"
       },
       {
@@ -4963,7 +4963,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Technic™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
