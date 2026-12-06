@@ -9,11 +9,6 @@
     "file": "downloads/retiring-theme-art.zip",
     "sets": 7
   },
-  "Bluey": {
-    "bytes": 396333,
-    "file": "downloads/retiring-theme-bluey.zip",
-    "sets": 5
-  },
   "Botanicals": {
     "bytes": 2138295,
     "file": "downloads/retiring-theme-botanicals.zip",
@@ -40,9 +35,9 @@
     "sets": 38
   },
   "DC": {
-    "bytes": 720847,
+    "bytes": 601780,
     "file": "downloads/retiring-theme-dc.zip",
-    "sets": 9
+    "sets": 8
   },
   "DREAMZzz": {
     "bytes": 736269,
@@ -50,9 +45,9 @@
     "sets": 7
   },
   "Disney": {
-    "bytes": 3329409,
+    "bytes": 3431964,
     "file": "downloads/retiring-theme-disney.zip",
-    "sets": 41
+    "sets": 42
   },
   "Duplo": {
     "bytes": 3645879,
@@ -60,19 +55,14 @@
     "sets": 45
   },
   "Editions": {
-    "bytes": 2114524,
+    "bytes": 110464,
     "file": "downloads/retiring-theme-editions.zip",
-    "sets": 21
+    "sets": 1
   },
   "Education": {
     "bytes": 272642,
     "file": "downloads/retiring-theme-education.zip",
     "sets": 4
-  },
-  "Family": {
-    "bytes": 132219,
-    "file": "downloads/retiring-theme-family.zip",
-    "sets": 1
   },
   "Fortnite": {
     "bytes": 916878,
@@ -95,9 +85,9 @@
     "sets": 29
   },
   "Icons": {
-    "bytes": 4556526,
+    "bytes": 2841113,
     "file": "downloads/retiring-theme-icons.zip",
-    "sets": 51
+    "sets": 31
   },
   "Ideas": {
     "bytes": 2162646,
@@ -115,9 +105,9 @@
     "sets": 1
   },
   "Mario": {
-    "bytes": 1370860,
+    "bytes": 637293,
     "file": "downloads/retiring-theme-mario.zip",
-    "sets": 14
+    "sets": 7
   },
   "Marvel": {
     "bytes": 2861211,
@@ -138,11 +128,6 @@
     "bytes": 918359,
     "file": "downloads/retiring-theme-monkie-kid.zip",
     "sets": 9
-  },
-  "Nike": {
-    "bytes": 358423,
-    "file": "downloads/retiring-theme-nike.zip",
-    "sets": 4
   },
   "Ninjago": {
     "bytes": 3626697,
