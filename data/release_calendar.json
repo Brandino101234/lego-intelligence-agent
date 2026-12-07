@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:35:46",
+  "generated_at": "2026-12-06T22:14:26",
   "months": {
     "2027-01": [
       {
@@ -350,7 +350,7 @@
         "pieces": 482,
         "price": "$39.99",
         "set_num": "40994",
-        "theme": "BrickHeadz",
+        "theme": "DC",
         "url": "https://www.lego.com/en-us/product/batman-figures-10th-anniversary-40994"
       },
       {
@@ -1046,6 +1046,42 @@
         "url": "https://www.lego.com/en-us/product/dune-buggy-42244"
       },
       {
+        "availability_status": "A_PRE_ORDER_FOR_DATE",
+        "availability_text": "Pre-order this item today, it will ship from January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blt7e268c2292ab9932/blta852dcb789f04003-11392_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt6dce7357e4ff8ab2/blta852dcb789f04003-11392_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt6f890436a5cade11/blta852dcb789f04003-11392_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltab90ee03b6f669d6/blta852dcb789f04003-11392_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltc28fea882cb2a5f2/blta852dcb789f04003-11392_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt46f8856e04b21b4f/blta852dcb789f04003-11392_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blta7ddddd32f315f90/blta852dcb789f04003-11392_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5d6b9c5be74f8579/blta852dcb789f04003-11392_WEB_SEC06_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt50f14bcedf5469a4/blta852dcb789f04003-11392_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5ba4084e5e03b134/blta852dcb789f04003-11392_Lifestyle_Cons_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt422e839d31c37845/blta852dcb789f04003-11392_Lifestyle_Build_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt001e1057707de759/blta852dcb789f04003-11392_Lifestyle_Build_06.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltd71a987db3686fd9/blta852dcb789f04003-11392_Lifestyle_Build_08.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt44914784b4e77e7d/blta852dcb789f04003-11392_Lifestyle_Build_09.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltb68b33afbcd3763d/blta852dcb789f04003-11392_Lifestyle_Build_10.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt685c6d592afd4ceb/blta852dcb789f04003-11392_Lifestyle_Envr_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt524f2e30e8a7ae00/blta852dcb789f04003-11392_Lifestyle_Envr_03.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltb1b933bebe27a1ae/blta852dcb789f04003-11392_Lifestyle_Envr_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltfa3a8edc6de84bb7/blta852dcb789f04003-11392_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt4a37e54f44355843/blta852dcb789f04003-11392_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Dune: Shai-Hulud - Sandworm of Arrakis",
+        "pieces": 1837,
+        "price": "$149.99",
+        "set_num": "11392",
+        "theme": "LEGO® Icons",
+        "url": "https://www.lego.com/en-us/product/dune-shai-hulud-sandworm-of-arrakis-11392"
+      },
+      {
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
@@ -1103,7 +1139,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -1823,7 +1859,7 @@
         "pieces": 380,
         "price": "$24.99",
         "set_num": "40992",
-        "theme": "Harry Potter™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/harry-draco-and-hagrid-figures-40992"
       },
       {
@@ -2066,7 +2102,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "BrickHeadz",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -3275,7 +3311,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "DUPLO®",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -4012,7 +4048,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Art",
+        "theme": "DC",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4222,7 +4258,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4250,7 +4286,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4278,7 +4314,7 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Star Wars™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
       },
       {
@@ -4473,7 +4509,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Art",
+        "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
