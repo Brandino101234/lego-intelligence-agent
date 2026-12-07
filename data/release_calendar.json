@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:14:26",
+  "generated_at": "2026-12-07T18:41:06",
   "months": {
     "2027-01": [
       {
@@ -1139,7 +1139,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -1859,7 +1859,7 @@
         "pieces": 380,
         "price": "$24.99",
         "set_num": "40992",
-        "theme": "BrickHeadz",
+        "theme": "Harry Potter™",
         "url": "https://www.lego.com/en-us/product/harry-draco-and-hagrid-figures-40992"
       },
       {
@@ -4048,7 +4048,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "DC",
+        "theme": "Batman™",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4258,7 +4258,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4314,7 +4314,7 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Minifigures",
+        "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
       },
       {
@@ -4511,6 +4511,38 @@
         "set_num": "75467",
         "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 4, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltd6fa9ddfd7582555/blt54cb90d1b34c7f80-11391_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt56a4efca1c42afb8/blt54cb90d1b34c7f80-11391_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltdcf36c73d8691e6c/blt54cb90d1b34c7f80-11391_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt0f58a13aff22a98d/blt54cb90d1b34c7f80-11391_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt6d95dca4b71c5b95/blt54cb90d1b34c7f80-11391_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt2f77b4f2526461b8/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt80e3a18e952c36ad/blt54cb90d1b34c7f80-11391_WEB_SEC07_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt959776f029851546/blt54cb90d1b34c7f80-11391_WEB_SEC08_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltf094219edb5aa4a9/blt54cb90d1b34c7f80-11391_WEB_SEC10_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt68e7be3920b36e55/blt54cb90d1b34c7f80-11391_WEB_SEC11_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt2872cbc4ca166bdf/blt54cb90d1b34c7f80-11391_WEB_SEC12_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt781f04f13ad02d47/blt54cb90d1b34c7f80-11391_11371_WEB_SEC09_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltd8ec59a5de03ef2f/blt54cb90d1b34c7f80-11391_11371_10350_WEB_SEC06_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltacd7196404ab2f09/blt54cb90d1b34c7f80-11391_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt84f3466e35a99f49/blt54cb90d1b34c7f80-11391_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/bltd6fa9ddfd7582555/blt54cb90d1b34c7f80-11391_Prod.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": true,
+        "insiders_early_access_text": "LEGO® Insider Early Access on this set – 1/1-1/3",
+        "launch_date": "2027-01-04",
+        "name": "Clock Tower",
+        "pieces": 3264,
+        "price": "$249.99",
+        "set_num": "11391",
+        "theme": "LEGO® Icons",
+        "url": "https://www.lego.com/en-us/product/clock-tower-11391"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
