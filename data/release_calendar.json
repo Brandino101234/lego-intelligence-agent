@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:39:41",
+  "generated_at": "2026-12-08T16:52:29",
   "months": {
     "2027-01": [
       {
@@ -1139,7 +1139,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -1596,6 +1596,45 @@
         "set_num": "76483",
         "theme": "Harry Potter™",
         "url": "https://www.lego.com/en-us/product/first-year-at-hogwarts-castle-76483"
+      },
+      {
+        "availability_status": "A_PRE_ORDER_FOR_DATE",
+        "availability_text": "Pre-order this item today, it will ship from January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltccca21277f60c7a0/blt2712d663103b59cf-11394_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt50cb9f57c81a04db/blt2712d663103b59cf-11394_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltc87fcbaad0852956/blt2712d663103b59cf-11394_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltee06bb49f24f08e0/blt2712d663103b59cf-11394_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltbf7a510200b76cf7/blt2712d663103b59cf-11394_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltcd4162dcd19ef0d8/blt2712d663103b59cf-11394_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt296c572429d0f869/blt2712d663103b59cf-11394_WEB_SEC06_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltfacd02f23513b51f/blt2712d663103b59cf-11394_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltab867708b79b87a0/blt2712d663103b59cf-11394_Lifestyle_Cons_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt9eb46f16bfd8bbad/blt2712d663103b59cf-11394_Lifestyle_Cons_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt35069ccc9d443541/blt2712d663103b59cf-11394_Lifestyle_Build_06.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltad56e37c5e41fa02/blt2712d663103b59cf-11394_Lifestyle_Build_07.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt139988ab61830530/blt2712d663103b59cf-11394_Lifestyle_Build_08.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltea4c5a44323fd612/blt2712d663103b59cf-11394_Lifestyle_Build_09.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt57c16b889fcfdb9f/blt2712d663103b59cf-11394_Lifestyle_Build_10.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt6191aead2210d491/blt2712d663103b59cf-11394_Lifestyle_Envr_01.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt656e2c707bf7f91b/blt2712d663103b59cf-11394_Lifestyle_Envr_03.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blte5e3ed2a1baf26ab/blt2712d663103b59cf-11394_Lifestyle_Envr_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt20c0c47c3a99194e/blt2712d663103b59cf-11394_Lifestyle_Envr_05.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt505c6b9dfc0dacda/blt2712d663103b59cf-11394_Lifestyle_Envr_07.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltf8b4442f1b3f8b5a/blt2712d663103b59cf-11394_Lifestyle_Envr_08.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltd7a7c0f482834c0b/blt2712d663103b59cf-11394_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt85b51e679e191e20/blt2712d663103b59cf-11394_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "French Bulldog Puppy",
+        "pieces": 1417,
+        "price": "$129.99",
+        "set_num": "11394",
+        "theme": "LEGO® Icons",
+        "url": "https://www.lego.com/en-us/product/french-bulldog-puppy-11394"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
@@ -2102,7 +2141,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "BrickHeadz",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -2777,7 +2816,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34101",
-        "theme": "Other",
+        "theme": null,
         "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
       },
       {
@@ -3311,7 +3350,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "DUPLO®",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -4048,7 +4087,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Batman™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4286,7 +4325,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4314,8 +4353,45 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Star Wars™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blt2f8969e66b8c89e8/blt0d5776dc12a7ebcb-31222_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt63e89993f073d91a/blt0d5776dc12a7ebcb-31222_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt14c4c90b177cd911/blt0d5776dc12a7ebcb-31222_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt777c846ff7f5ef9b/blt0d5776dc12a7ebcb-31222_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt80850e68a28a9f99/blt0d5776dc12a7ebcb-31222_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt6784fbe13e7de546/blt0d5776dc12a7ebcb-31222_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt71698eded28de26f/blt0d5776dc12a7ebcb-31222_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt50b769301038c469/blt0d5776dc12a7ebcb-31222_Lifestyle_Envr_01.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltf819c2e67f9ea341/blt0d5776dc12a7ebcb-31222_Lifestyle_Envr_03.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt1c6458ac4d8b436d/blt0d5776dc12a7ebcb-31222_Lifestyle_Cons_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt2b86763f1bdf8543/blt0d5776dc12a7ebcb-31222_Lifestyle_Cons_01.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt572e70ce3c3b766d/blt0d5776dc12a7ebcb-31222_Lifestyle_Build_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltc6f50dcde57eab65/blt0d5776dc12a7ebcb-31222_Lifestyle_Build_05.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltc02394e16668e961/blt0d5776dc12a7ebcb-31222_Lifestyle_Build_09.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt044bf8b51299a1da/blt0d5776dc12a7ebcb-31222_Lifestyle_Build_06.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt5c53b06e037894f8/blt0d5776dc12a7ebcb-31222_Lifestyle_Build_07.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt641ad00dfcda3801/blt0d5776dc12a7ebcb-31222_Lifestyle_Build_08.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt91aa0ffb4b65b3c1/blt0d5776dc12a7ebcb-31222_Lifestyle_Envr_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt29f4bb5586f6c07d/blt0d5776dc12a7ebcb-31222_Lifestyle_Envr_05.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt6fb108cbfe2a9213/blt0d5776dc12a7ebcb-31222_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/bltac0e7a406f42cbb9/blt0d5776dc12a7ebcb-31222_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Vincent van Gogh – Almond Blossom",
+        "pieces": 2903,
+        "price": "$219.99",
+        "set_num": "31222",
+        "theme": "Art",
+        "url": "https://www.lego.com/en-us/product/vincent-van-gogh-almond-blossom-31222"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
@@ -4509,7 +4585,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -4995,7 +5071,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Minifigures",
+        "theme": "Technic™",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
