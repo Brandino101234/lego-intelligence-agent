@@ -9,10 +9,15 @@
     "file": "downloads/retiring-theme-art.zip",
     "sets": 7
   },
+  "Bluey": {
+    "bytes": 396333,
+    "file": "downloads/retiring-theme-bluey.zip",
+    "sets": 5
+  },
   "Botanicals": {
-    "bytes": 2138295,
+    "bytes": 2061767,
     "file": "downloads/retiring-theme-botanicals.zip",
-    "sets": 25
+    "sets": 24
   },
   "BrickHeadz": {
     "bytes": 1526377,
@@ -20,9 +25,9 @@
     "sets": 23
   },
   "City": {
-    "bytes": 4212144,
+    "bytes": 4159236,
     "file": "downloads/retiring-theme-city.zip",
-    "sets": 59
+    "sets": 58
   },
   "Classic": {
     "bytes": 820128,
@@ -30,14 +35,14 @@
     "sets": 9
   },
   "Creator": {
-    "bytes": 2693099,
+    "bytes": 2619907,
     "file": "downloads/retiring-theme-creator.zip",
-    "sets": 38
+    "sets": 37
   },
   "DC": {
-    "bytes": 601780,
+    "bytes": 720847,
     "file": "downloads/retiring-theme-dc.zip",
-    "sets": 8
+    "sets": 9
   },
   "DREAMZzz": {
     "bytes": 736269,
@@ -55,14 +60,19 @@
     "sets": 45
   },
   "Editions": {
-    "bytes": 110464,
+    "bytes": 2114524,
     "file": "downloads/retiring-theme-editions.zip",
-    "sets": 1
+    "sets": 21
   },
   "Education": {
     "bytes": 272642,
     "file": "downloads/retiring-theme-education.zip",
     "sets": 4
+  },
+  "Family": {
+    "bytes": 132219,
+    "file": "downloads/retiring-theme-family.zip",
+    "sets": 1
   },
   "Fortnite": {
     "bytes": 916878,
@@ -85,9 +95,9 @@
     "sets": 29
   },
   "Icons": {
-    "bytes": 2705301,
+    "bytes": 4556526,
     "file": "downloads/retiring-theme-icons.zip",
-    "sets": 30
+    "sets": 51
   },
   "Ideas": {
     "bytes": 2162646,
@@ -105,9 +115,9 @@
     "sets": 1
   },
   "Mario": {
-    "bytes": 637293,
+    "bytes": 1370860,
     "file": "downloads/retiring-theme-mario.zip",
-    "sets": 7
+    "sets": 14
   },
   "Marvel": {
     "bytes": 2861211,
@@ -128,6 +138,11 @@
     "bytes": 918359,
     "file": "downloads/retiring-theme-monkie-kid.zip",
     "sets": 9
+  },
+  "Nike": {
+    "bytes": 358423,
+    "file": "downloads/retiring-theme-nike.zip",
+    "sets": 4
   },
   "Ninjago": {
     "bytes": 3626697,
@@ -155,9 +170,9 @@
     "sets": 3
   },
   "Speed Champions": {
-    "bytes": 1866336,
+    "bytes": 1794423,
     "file": "downloads/retiring-theme-speed-champions.zip",
-    "sets": 25
+    "sets": 24
   },
   "Star Wars": {
     "bytes": 4405455,
@@ -165,9 +180,9 @@
     "sets": 62
   },
   "Technic": {
-    "bytes": 3116192,
+    "bytes": 3049026,
     "file": "downloads/retiring-theme-technic.zip",
-    "sets": 39
+    "sets": 38
   },
   "The Legend of Zelda": {
     "bytes": 108799,

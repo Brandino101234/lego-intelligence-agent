@@ -448,5 +448,33 @@
     "qualifying_text": "Spend over $150 to unlock this gift",
     "timestamp": "2026-12-02T02:32:23",
     "type": "gwp_started"
+  },
+  {
+    "end_date": null,
+    "gwp_code": "40904",
+    "name": "Festive Gingerbread Lantern",
+    "qualifying_text": "Spend over $80 to unlock this gift",
+    "timestamp": "2026-12-09T01:42:28",
+    "type": "gwp_started"
+  },
+  {
+    "end_date": null,
+    "gwp_code": "5009325",
+    "name": "The Simpsons Living Room",
+    "qualifying_text": "Unlock when purchasing The Simpsons™: Krusty Burger",
+    "timestamp": "2026-12-09T01:42:28",
+    "type": "gwp_started"
+  },
+  {
+    "gwp_code": "40888",
+    "name": "Godzilla Logo & Footprint",
+    "timestamp": "2026-12-09T01:42:28",
+    "type": "gwp_ended"
+  },
+  {
+    "gwp_code": "40903",
+    "name": "Mini Poinsettias",
+    "timestamp": "2026-12-09T01:42:28",
+    "type": "gwp_ended"
   }
 ]

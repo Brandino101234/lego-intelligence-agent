@@ -1,22 +1,22 @@
 {
-  "40888": {
+  "40904": {
     "end_date": null,
-    "end_date_raw": "12/08/2026",
-    "gwp_code": "40888",
-    "image": "https://www.lego.com/cdn/cs/set/assets/blt6831b408d7d78153/40888_Prod.png",
+    "end_date_raw": "12/16/2026",
+    "gwp_code": "40904",
+    "image": "https://www.lego.com/cdn/cs/set/assets/blt4232c6f4992995b5/blt0c9a5b3d2d2eeef8-40904_Prod_en-gb.png",
     "insiders_only": false,
-    "name": "Godzilla Logo & Footprint",
-    "qualifying_text": "Unlock when purchasing Godzilla",
-    "url": "https://www.lego.com/en-us/search?q=40888"
+    "name": "Festive Gingerbread Lantern",
+    "qualifying_text": "Spend over $80 to unlock this gift",
+    "url": "https://www.lego.com/en-us/search?q=40904"
   },
-  "40903": {
+  "5009325": {
     "end_date": null,
-    "end_date_raw": "12/08/2026",
-    "gwp_code": "40903",
-    "image": "https://www.lego.com/cdn/cs/set/assets/blt6c96b03576bbadc8/blt4cc4a0c0e4a50716-40903_Prod_en-gb.png",
-    "insiders_only": false,
-    "name": "Mini Poinsettias",
-    "qualifying_text": "Spend over $150 to unlock this gift",
-    "url": "https://www.lego.com/en-us/search?q=40903"
+    "end_date_raw": "12/16/2026",
+    "gwp_code": "5009325",
+    "image": "https://www.lego.com/cdn/cs/set/assets/blt847889f6aff66c7f/5009325_Prod.png",
+    "insiders_only": true,
+    "name": "The Simpsons Living Room",
+    "qualifying_text": "Unlock when purchasing The Simpsons™: Krusty Burger",
+    "url": "https://www.lego.com/en-us/search?q=5009325"
   }
 }
