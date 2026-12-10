@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-09T01:42:10",
+  "generated_at": "2026-12-09T19:41:12",
   "months": {
     "2027-01": [
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [],
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltcc74ec35f9af4196/blt4e5602ec5c085a5b-11096_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt3710712af20e8e2c/blt4e5602ec5c085a5b-11096_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt8f35acfc5b60ce6e/blt4e5602ec5c085a5b-11096_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt53611074d6b5594e/blt4e5602ec5c085a5b-11096_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt04be02865d286ec5/blt4e5602ec5c085a5b-11096_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt077ca685d713a4da/blt4e5602ec5c085a5b-11096_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt25e43f59de713ab6/blt4e5602ec5c085a5b-11096_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blta1208cabef9363d1/blt4e5602ec5c085a5b-11096_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt444f8b56f104e16b/blt4e5602ec5c085a5b-11096_WEB_SEC06_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5fb53187c68223a7/blt4e5602ec5c085a5b-11096_Lifestyle_cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7cde280d5ae297da/blt4e5602ec5c085a5b-11096_Lifestyle_build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7d9cfe065645729f/blt4e5602ec5c085a5b-11096_Lifestyle_envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt2081defa0080034f/blt4e5602ec5c085a5b-11096_Box5_v39_en-us.png"
+        ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blta42ccb653ae8ae41/blt4e5602ec5c085a5b-11096_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -1302,6 +1316,37 @@
         "url": "https://www.lego.com/en-us/product/f1-pit-wall-williams-aston-martin-f1-race-cars-60527"
       },
       {
+        "availability_status": "A_PRE_ORDER_FOR_DATE",
+        "availability_text": "Pre-order this item today, it will ship from January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blt4f90e090cfef19f3/blt9afc706ab57ba15b-43057_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltfd8cf38dd2c63d21/blt9afc706ab57ba15b-43057_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5876d901aa993c34/blt9afc706ab57ba15b-43057_WEB_PRI_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltfb6a45ecf8fe587c/blt9afc706ab57ba15b-43057_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltd36b86cba41fbbea/blt9afc706ab57ba15b-43057_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt28bc4b9f8b116453/blt9afc706ab57ba15b-43057_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blte6d6c952deef0b44/blt9afc706ab57ba15b-43057_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltc84a511f57e0fa98/blt9afc706ab57ba15b-43057_Lifestyle_cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt37d88597628dd841/blt9afc706ab57ba15b-43057_Lifestyle_cons_2.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltedcd8b1782596de8/blt9afc706ab57ba15b-43057_Lifestyle_cons_3.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt02d2ba5500c3f4a6/blt9afc706ab57ba15b-43057_Lifestyle_cons_4.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blta1c06cad95457151/blt9afc706ab57ba15b-43057_Lifestyle_build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt46f96d3ae63032ed/blt9afc706ab57ba15b-43057_Lifestyle_envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltb927a5af5383ad1c/blt9afc706ab57ba15b-43057_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/bltb49b4d305a22bece/blt9afc706ab57ba15b-43057_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "F1® Race Week Calendar 2027",
+        "pieces": 1006,
+        "price": "$99.99",
+        "set_num": "43057",
+        "theme": "LEGO® Editions",
+        "url": "https://www.lego.com/en-us/product/f1-race-week-calendar-2027-43057"
+      },
+      {
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
@@ -1698,7 +1743,6 @@
           "https://www.lego.com/cdn/cs/set/assets/blt16ca03f646fd2e22/bltd34b1d95b6d592d9-71882_WEB_SEC05_NOBG.png",
           "https://www.lego.com/cdn/cs/set/assets/blt25ccbaa0d345d825/bltd34b1d95b6d592d9-71882_ecomBuildDim_02.png",
           "https://www.lego.com/cdn/cs/set/assets/blt55b14b963519301d/bltd34b1d95b6d592d9-71882_Lifestyle_Cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt4d4f631d35189401/bltd34b1d95b6d592d9-71882_Lifestyle_Cons_2.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blt5b1c8342a6343d11/bltd34b1d95b6d592d9-71882_Lifestyle_Build.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blte8366c82ea2685ce/bltd34b1d95b6d592d9-71882_Lifestyle_Envr.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blta46777f0bedf4961/bltd34b1d95b6d592d9-71882_Box5_v39_en-us.png"
@@ -1884,7 +1928,7 @@
         "pieces": 380,
         "price": "$24.99",
         "set_num": "40992",
-        "theme": "BrickHeadz",
+        "theme": "Harry Potter™",
         "url": "https://www.lego.com/en-us/product/harry-draco-and-hagrid-figures-40992"
       },
       {
@@ -2302,10 +2346,10 @@
           "https://www.lego.com/cdn/cs/set/assets/bltd0e582fa0955389e/blt99427b9edfa28868-71881_WEB_SEC02_NOBG.png",
           "https://www.lego.com/cdn/cs/set/assets/blt58c1b7ef79245c06/blt99427b9edfa28868-71881_WEB_SEC04_NOBG.png",
           "https://www.lego.com/cdn/cs/set/assets/bltb17982fc6acf7fa8/blt99427b9edfa28868-71881_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt63fa4c1b8290d3be/blt99427b9edfa28868-71881_Lifestyle_Cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt6391a2739a474e50/blt99427b9edfa28868-71881_Lifestyle_Cons_2.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt44f384dbce2cc77c/blt99427b9edfa28868-71881_Lifestyle_Build.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt60164489c51cdda7/blt99427b9edfa28868-71881_Lifestyle_Envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltde64813c93f0dbe0/blt99427b9edfa28868-71881_Lifestyle_Cons_en-us.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt5d377c2043f6bb45/blt99427b9edfa28868-71881_Lifestyle_Cons_2_en-us.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt09adc7efc0f9ad55/blt99427b9edfa28868-71881_Lifestyle_Build_en-us.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blte1efd42dfb72d706/blt99427b9edfa28868-71881_Lifestyle_Envr_en-us.jpg",
           "https://www.lego.com/cdn/cs/set/assets/bltea5b9f7eb3901005/blt99427b9edfa28868-71881_Box5_v39_en-us.png"
         ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt03a2d0c75b908aff/blt99427b9edfa28868-71881_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
@@ -3336,7 +3380,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "DUPLO®",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -4283,7 +4327,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4311,7 +4355,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4331,7 +4375,7 @@
           "https://www.lego.com/cdn/cs/set/assets/blt288eb45d27c461db/blt5c672d3e13bb2b76-75482_Lifestyle_Envr.jpg",
           "https://www.lego.com/cdn/cs/set/assets/bltfa8e44b173470d94/blt5c672d3e13bb2b76-75482_Box5_v39.png"
         ],
-        "image": "https://www.lego.com/cdn/cs/set/assets/?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "image": "https://www.lego.com/cdn/cs/set/assets/bltad938d02845366a6/blt5c672d3e13bb2b76-75482_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
         "launch_date": "2027-01-01",
@@ -4571,7 +4615,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Art",
+        "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -5057,7 +5101,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Minifigures",
+        "theme": "Technic™",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
