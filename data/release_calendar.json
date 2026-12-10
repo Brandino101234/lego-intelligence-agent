@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:41:12",
+  "generated_at": "2026-12-10T05:23:35",
   "months": {
     "2027-01": [
       {
@@ -1139,7 +1139,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -2171,7 +2171,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "BrickHeadz",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -2846,7 +2846,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34101",
-        "theme": null,
+        "theme": "Other",
         "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
       },
       {
@@ -3380,7 +3380,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "Disney™",
+        "theme": "DUPLO®",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -4117,7 +4117,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Batman™",
+        "theme": "DC",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4615,7 +4615,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
