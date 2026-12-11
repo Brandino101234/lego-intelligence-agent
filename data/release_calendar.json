@@ -1,26 +1,12 @@
 {
-  "generated_at": "2026-12-10T05:23:35",
+  "generated_at": "2026-12-10T22:12:46",
   "months": {
     "2027-01": [
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/bltcc74ec35f9af4196/blt4e5602ec5c085a5b-11096_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt3710712af20e8e2c/blt4e5602ec5c085a5b-11096_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt8f35acfc5b60ce6e/blt4e5602ec5c085a5b-11096_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt53611074d6b5594e/blt4e5602ec5c085a5b-11096_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt04be02865d286ec5/blt4e5602ec5c085a5b-11096_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt077ca685d713a4da/blt4e5602ec5c085a5b-11096_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt25e43f59de713ab6/blt4e5602ec5c085a5b-11096_WEB_SEC04_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blta1208cabef9363d1/blt4e5602ec5c085a5b-11096_WEB_SEC05_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt444f8b56f104e16b/blt4e5602ec5c085a5b-11096_WEB_SEC06_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt5fb53187c68223a7/blt4e5602ec5c085a5b-11096_Lifestyle_cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt7cde280d5ae297da/blt4e5602ec5c085a5b-11096_Lifestyle_build.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt7d9cfe065645729f/blt4e5602ec5c085a5b-11096_Lifestyle_envr.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt2081defa0080034f/blt4e5602ec5c085a5b-11096_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blta42ccb653ae8ae41/blt4e5602ec5c085a5b-11096_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -1139,7 +1125,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -1928,7 +1914,7 @@
         "pieces": 380,
         "price": "$24.99",
         "set_num": "40992",
-        "theme": "Harry Potter™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/harry-draco-and-hagrid-figures-40992"
       },
       {
@@ -1970,8 +1956,8 @@
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
         "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blt5db0e58fa8a1d3fc/bltdf0b8330c4872684-42715_Prod_en-gb.png",
           "https://www.lego.com/cdn/cs/set/assets/blt4a2d2f7c34109cf4/bltdf0b8330c4872684-42715_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt2fd78e3594c89e2b/bltdf0b8330c4872684-42715_boxprod_v29.png",
           "https://www.lego.com/cdn/cs/set/assets/blt9f85a451ac72d2d0/bltdf0b8330c4872684-42715_WEB_SEC02_NOBG.png",
           "https://www.lego.com/cdn/cs/set/assets/blt88053fbbc0f4a286/bltdf0b8330c4872684-42715_WEB_SEC03_NOBG.png",
           "https://www.lego.com/cdn/cs/set/assets/bltee48eb337558e118/bltdf0b8330c4872684-42715_WEB_SEC04_NOBG.png",
@@ -2171,7 +2157,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "Disney™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -2846,7 +2832,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34101",
-        "theme": "Other",
+        "theme": null,
         "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
       },
       {
@@ -3380,7 +3366,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "DUPLO®",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -4117,7 +4103,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "DC",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4615,7 +4601,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Art",
+        "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -4849,6 +4835,27 @@
         "availability_text": "Coming soon on March 1, 2027",
         "future_gwp": null,
         "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blt9c8b39de1e950975/blt684be884ae4c1a7f-43059_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt0a70b4c68d63f45f/blt684be884ae4c1a7f-43059_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt7fb231f5c62e6d51/blt684be884ae4c1a7f-43059_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5e7ce0585eb21da1/blt684be884ae4c1a7f-43059_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt02c7f7cbd4e4487c/blt684be884ae4c1a7f-43059_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-03-01",
+        "name": "Cadillac MAC-26 F1® Car",
+        "pieces": 712,
+        "price": "$99.99",
+        "set_num": "43059",
+        "theme": "LEGO® Editions",
+        "url": "https://www.lego.com/en-us/product/cadillac-mac-26-f1-car-43059"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on March 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/bltbc1034240ed4af1a/bltc81f4a50472c18ab-77277_Prod.png",
           "https://www.lego.com/cdn/cs/set/assets/blt735bfb975e83e0f7/bltc81f4a50472c18ab-77277_boxprod_v39_en-us.png",
           "https://www.lego.com/cdn/cs/set/assets/bltbaf994c041e3785c/bltc81f4a50472c18ab-77277_WEB_SEC01_NOBG.png",
@@ -4867,6 +4874,31 @@
         "set_num": "77277",
         "theme": "Speed Champions",
         "url": "https://www.lego.com/en-us/product/cadillac-mac-26-f1-race-car-77277"
+      },
+      {
+        "availability_status": "A_PRE_ORDER_FOR_DATE",
+        "availability_text": "Pre-order this item today, it will ship from March 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blt3d195ae79f12bfc5/blt9a6f166b38648b27-67021_Prod_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt9caab94fc1c084d5/blt9a6f166b38648b27-67021_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt581c7ee8d0b8c0d5/blt9a6f166b38648b27-67021_WEB_PRI_NOBG_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt0cedca1e8d6ba052/blt9a6f166b38648b27-67021_WEB_SEC01_NOBG_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt06ca70203466ec77/blt9a6f166b38648b27-67021_WEB_SEC02_NOBG_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt6f02eb03dd8a9fc7/blt9a6f166b38648b27-67021_WEB_SEC03_NOBG_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltecc4a69833f57c6d/blt9a6f166b38648b27-67021_ecomBuildDim_02_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt2a0068f53071b570/blt9a6f166b38648b27-67021_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt6b17f93485f48c9f/blt9a6f166b38648b27-67021_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-03-01",
+        "name": "Doctor Doom Collectors' Edition",
+        "pieces": 1421,
+        "price": "$149.99",
+        "set_num": "67021",
+        "theme": "Marvel",
+        "url": "https://www.lego.com/en-us/product/doctor-doom-collectors-edition-67021"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
@@ -5101,7 +5133,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Technic™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
