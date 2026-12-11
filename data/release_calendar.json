@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:12:46",
+  "generated_at": "2026-12-11T06:38:08",
   "months": {
     "2027-01": [
       {
@@ -1125,7 +1125,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -2157,7 +2157,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "BrickHeadz",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -2832,7 +2832,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34101",
-        "theme": null,
+        "theme": "Other",
         "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
       },
       {
@@ -3366,7 +3366,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "Disney™",
+        "theme": "DUPLO®",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
