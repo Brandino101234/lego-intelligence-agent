@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-11T06:38:08",
+  "generated_at": "2026-12-11T22:11:08",
   "months": {
     "2027-01": [
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [],
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltcc74ec35f9af4196/blt4e5602ec5c085a5b-11096_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt3710712af20e8e2c/blt4e5602ec5c085a5b-11096_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt8f35acfc5b60ce6e/blt4e5602ec5c085a5b-11096_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt53611074d6b5594e/blt4e5602ec5c085a5b-11096_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt04be02865d286ec5/blt4e5602ec5c085a5b-11096_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt077ca685d713a4da/blt4e5602ec5c085a5b-11096_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt25e43f59de713ab6/blt4e5602ec5c085a5b-11096_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blta1208cabef9363d1/blt4e5602ec5c085a5b-11096_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt444f8b56f104e16b/blt4e5602ec5c085a5b-11096_WEB_SEC06_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5fb53187c68223a7/blt4e5602ec5c085a5b-11096_Lifestyle_cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7cde280d5ae297da/blt4e5602ec5c085a5b-11096_Lifestyle_build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7d9cfe065645729f/blt4e5602ec5c085a5b-11096_Lifestyle_envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt2081defa0080034f/blt4e5602ec5c085a5b-11096_Box5_v39_en-us.png"
+        ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blta42ccb653ae8ae41/blt4e5602ec5c085a5b-11096_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -17,6 +31,49 @@
         "set_num": "11096",
         "theme": "DUPLO®",
         "url": "https://www.lego.com/en-us/product/3-in-1-wild-animals-with-babies-11096"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blt514ab4030f4c0849/72118_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt0a0218a9799154a8/blt4442c007ef5e6fec-72118_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt03981aa4cd7ec260/blt4442c007ef5e6fec-72118_WEB_PRI_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt4449083e83d51682/blt4442c007ef5e6fec-72118_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltd2e953a32ff51758/blt4442c007ef5e6fec-72118_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltcfcd7b26241d6701/blt4442c007ef5e6fec-72118_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blte589c8fcb674d3d0/blt4442c007ef5e6fec-72118_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt3ec641b06b055b59/blt4442c007ef5e6fec-72118_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltdae94e70d1c9aab6/blt4442c007ef5e6fec-72118_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt3d280d8a827ddd8f/blt4442c007ef5e6fec-72118_Lifestyle_cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt513f52d1f548b40b/blt4442c007ef5e6fec-72118_Lifestyle_cons_10.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt3f2ddb0f0307c31a/blt4442c007ef5e6fec-72118_Lifestyle_cons_12.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7834e3ad775f68e7/blt4442c007ef5e6fec-72118_Lifestyle_cons_2.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt325659a4c932f7fb/blt4442c007ef5e6fec-72118_Lifestyle_cons_3.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt3c128ed1ebba410f/blt4442c007ef5e6fec-72118_Lifestyle_cons_4.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltc8cedb489a991f71/blt4442c007ef5e6fec-72118_Lifestyle_cons_6.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt45c63fc7afdd700c/blt4442c007ef5e6fec-72118_Lifestyle_cons_7.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt84f3fd93ded5971b/blt4442c007ef5e6fec-72118_Lifestyle_cons_9.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt62b7287333f2ab8d/blt4442c007ef5e6fec-72118_Lifestyle_build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt8f846595ed93dd2e/blt4442c007ef5e6fec-72118_Lifestyle_envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt94ff09aebacdca4a/blt4442c007ef5e6fec-72118_Lifestyle_envr_2.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt47f7ef5c04765fda/blt4442c007ef5e6fec-72118_Lifestyle_envr_3.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt82c99635b2bfd45f/blt4442c007ef5e6fec-72118_Lifestyle_envr_4.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt000fd9a2d798b6c9/blt4442c007ef5e6fec-72118_Lifestyle_envr_5.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt3912fb75a2891e6c/blt4442c007ef5e6fec-72118_Lifestyle_envr_6.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltbb2d2e197de4c8ef/blt4442c007ef5e6fec-72118_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt22336eeb8c79881c/72118_Prod.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "All-in-One Activator (with SMART Brick)",
+        "pieces": 81,
+        "price": "$39.99",
+        "set_num": "72118",
+        "theme": null,
+        "url": "https://www.lego.com/en-us/product/smart-play-all-in-one-activator-72118"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
@@ -336,7 +393,7 @@
         "pieces": 482,
         "price": "$39.99",
         "set_num": "40994",
-        "theme": "DC",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/batman-figures-10th-anniversary-40994"
       },
       {
@@ -601,7 +658,7 @@
         "pieces": 135,
         "price": "$19.99",
         "set_num": "34103",
-        "theme": null,
+        "theme": "LEGO® Cutelings",
         "url": "https://www.lego.com/en-us/product/charlii-trendy-cat-34103"
       },
       {
@@ -1302,8 +1359,8 @@
         "url": "https://www.lego.com/en-us/product/f1-pit-wall-williams-aston-martin-f1-race-cars-60527"
       },
       {
-        "availability_status": "A_PRE_ORDER_FOR_DATE",
-        "availability_text": "Pre-order this item today, it will ship from January 1, 2027",
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
         "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/blt4f90e090cfef19f3/blt9afc706ab57ba15b-43057_Prod.png",
@@ -3807,7 +3864,7 @@
         "pieces": 149,
         "price": "$19.99",
         "set_num": "34106",
-        "theme": null,
+        "theme": "LEGO® Cutelings",
         "url": "https://www.lego.com/en-us/product/spriinkles-birthday-party-elephant-34106"
       },
       {
@@ -3894,7 +3951,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34102",
-        "theme": null,
+        "theme": "LEGO® Cutelings",
         "url": "https://www.lego.com/en-us/product/sunnii-flower-bunny-34102"
       },
       {
@@ -3952,7 +4009,7 @@
         "pieces": 137,
         "price": "$19.99",
         "set_num": "34104",
-        "theme": null,
+        "theme": "LEGO® Cutelings",
         "url": "https://www.lego.com/en-us/product/swiftii-adventure-puppy-34104"
       },
       {
@@ -4103,7 +4160,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Art",
+        "theme": "Batman™",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4341,7 +4398,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4369,7 +4426,7 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Star Wars™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
       },
       {
@@ -4497,7 +4554,7 @@
         "pieces": 139,
         "price": "$19.99",
         "set_num": "34105",
-        "theme": null,
+        "theme": "LEGO® Cutelings",
         "url": "https://www.lego.com/en-us/product/yummii-picnic-panda-34105"
       },
       {
@@ -4601,7 +4658,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
