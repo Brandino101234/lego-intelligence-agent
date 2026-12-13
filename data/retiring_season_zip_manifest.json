@@ -1,28 +1,28 @@
 {
   "2026-12": {
-    "bytes": 15167315,
+    "bytes": 13065761,
     "file": "downloads/retiring-2026-12.zip",
-    "sets": 176
+    "sets": 150
   },
   "2027-07": {
-    "bytes": 9620543,
+    "bytes": 8109955,
     "file": "downloads/retiring-2027-07.zip",
-    "sets": 114
+    "sets": 92
   },
   "2027-12": {
-    "bytes": 21993642,
+    "bytes": 17579644,
     "file": "downloads/retiring-2027-12.zip",
-    "sets": 264
+    "sets": 208
   },
   "2028-07": {
-    "bytes": 1339008,
+    "bytes": 491454,
     "file": "downloads/retiring-2028-07.zip",
-    "sets": 16
+    "sets": 6
   },
   "2028-12": {
-    "bytes": 14968652,
+    "bytes": 13962613,
     "file": "downloads/retiring-2028-12.zip",
-    "sets": 172
+    "sets": 160
   },
   "2029-07": {
     "bytes": 69307,
@@ -35,9 +35,9 @@
     "sets": 8
   },
   "2030-12": {
-    "bytes": 1373461,
+    "bytes": 1264627,
     "file": "downloads/retiring-2030-12.zip",
-    "sets": 19
+    "sets": 18
   },
   "2031-12": {
     "bytes": 113193,

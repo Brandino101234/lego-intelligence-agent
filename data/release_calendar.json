@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:53:16",
+  "generated_at": "2026-12-13T04:39:57",
   "months": {
     "2027-01": [
       {
@@ -393,7 +393,7 @@
         "pieces": 482,
         "price": "$39.99",
         "set_num": "40994",
-        "theme": "DC",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/batman-figures-10th-anniversary-40994"
       },
       {
@@ -2214,7 +2214,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "BrickHeadz",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -2469,41 +2469,6 @@
         "set_num": "31397",
         "theme": "Creator 3-in-1",
         "url": "https://www.lego.com/en-us/product/kawaii-style-bento-box-31397"
-      },
-      {
-        "availability_status": "A_PRE_ORDER_FOR_DATE",
-        "availability_text": "Pre-order this item today, it will ship from January 1, 2027",
-        "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/bltc4c065258e0f34c9/blt4a1260e0234aded1-43324_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt37e58b0da7709a95/blt4a1260e0234aded1-43324_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt79d3dfc7ee0f3720/blt4a1260e0234aded1-43324_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt09f0262c0078514c/blt4a1260e0234aded1-43324_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt91c8a69d577a8650/blt4a1260e0234aded1-43324_WEB_SEC04_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltd06123846bfcc0f8/blt4a1260e0234aded1-43324_WEB_SEC05_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt55c1b464ec02a923/blt4a1260e0234aded1-43324_WEB_SEC06_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt830269fd3c522cd6/blt4a1260e0234aded1-43324_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltd3c9d947d3f2eece/blt4a1260e0234aded1-43324_Lifestyle_Cons_01.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt82985fea76d18ecb/blt4a1260e0234aded1-43324_Lifestyle_Cons_02.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt1a9b7410f3c3406e/blt4a1260e0234aded1-43324_Lifestyle_Build_04.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt9cb4b31b4138be4b/blt4a1260e0234aded1-43324_Lifestyle_Build_05.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt22f1c890532c7519/blt4a1260e0234aded1-43324_Lifestyle_Build_06.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt58af1911121bac55/blt4a1260e0234aded1-43324_Lifestyle_Envr_01.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt212de199bc937c7f/blt4a1260e0234aded1-43324_Lifestyle_Envr_03.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt185bf8ee12a13701/blt4a1260e0234aded1-43324_Lifestyle_Envr_04.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt4d966409500b03ee/blt4a1260e0234aded1-43324_Lifestyle_Envr_05.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/bltd7db45f0ea9b9b04/blt4a1260e0234aded1-43324_Box5_v39_en-us.png"
-        ],
-        "image": "https://www.lego.com/cdn/cs/set/assets/bltc4c065258e0f34c9/blt4a1260e0234aded1-43324_Prod.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
-        "insiders_early_access": false,
-        "insiders_early_access_text": null,
-        "launch_date": "2027-01-01",
-        "name": "Lady and the Tramp",
-        "pieces": 1044,
-        "price": "$79.99",
-        "set_num": "43324",
-        "theme": "Disney™",
-        "url": "https://www.lego.com/en-us/product/lady-and-the-tramp-43324"
       },
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
@@ -2889,7 +2854,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34101",
-        "theme": "Other",
+        "theme": "LEGO® Cutelings",
         "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
       },
       {
@@ -4370,7 +4335,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4658,7 +4623,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -5190,7 +5155,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Minifigures",
+        "theme": "Technic™",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
