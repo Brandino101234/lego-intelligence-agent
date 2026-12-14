@@ -2498,5 +2498,13 @@
     "theme": "Disney™",
     "timestamp": "2026-12-13T04:39:57",
     "type": "removed_from_calendar"
+  },
+  {
+    "month": "2027-01",
+    "name": "Lady and the Tramp",
+    "set_num": "43324",
+    "theme": "Disney™",
+    "timestamp": "2026-12-14T05:04:42",
+    "type": "added_to_calendar"
   }
 ]

@@ -9,15 +9,15 @@
     "file": "downloads/retiring-theme-art.zip",
     "sets": 7
   },
-  "Botanicals": {
-    "bytes": 2121692,
-    "file": "downloads/retiring-theme-botanicals.zip",
-    "sets": 25
+  "Bluey": {
+    "bytes": 396333,
+    "file": "downloads/retiring-theme-bluey.zip",
+    "sets": 5
   },
   "BrickHeadz": {
-    "bytes": 1483260,
+    "bytes": 1422412,
     "file": "downloads/retiring-theme-brickheadz.zip",
-    "sets": 22
+    "sets": 21
   },
   "City": {
     "bytes": 4083688,
@@ -29,25 +29,15 @@
     "file": "downloads/retiring-theme-classic.zip",
     "sets": 9
   },
-  "Creator": {
-    "bytes": 2548666,
-    "file": "downloads/retiring-theme-creator.zip",
-    "sets": 36
-  },
   "DC": {
     "bytes": 720847,
     "file": "downloads/retiring-theme-dc.zip",
     "sets": 9
   },
-  "DREAMZzz": {
-    "bytes": 736269,
-    "file": "downloads/retiring-theme-dreamzzz.zip",
-    "sets": 7
-  },
   "Disney": {
-    "bytes": 1085555,
+    "bytes": 3431964,
     "file": "downloads/retiring-theme-disney.zip",
-    "sets": 14
+    "sets": 42
   },
   "Duplo": {
     "bytes": 3645879,
@@ -70,9 +60,9 @@
     "sets": 1
   },
   "Fortnite": {
-    "bytes": 158244,
+    "bytes": 759906,
     "file": "downloads/retiring-theme-fortnite.zip",
-    "sets": 2
+    "sets": 9
   },
   "Friends": {
     "bytes": 4819020,
@@ -90,14 +80,14 @@
     "sets": 28
   },
   "Icons": {
-    "bytes": 4456781,
+    "bytes": 3964827,
     "file": "downloads/retiring-theme-icons.zip",
-    "sets": 50
+    "sets": 45
   },
   "Ideas": {
-    "bytes": 2055101,
+    "bytes": 146022,
     "file": "downloads/retiring-theme-ideas.zip",
-    "sets": 24
+    "sets": 2
   },
   "Jurassic": {
     "bytes": 1021499,
@@ -110,19 +100,14 @@
     "sets": 1
   },
   "Mario": {
-    "bytes": 637293,
+    "bytes": 1370860,
     "file": "downloads/retiring-theme-mario.zip",
-    "sets": 7
+    "sets": 14
   },
   "Marvel": {
     "bytes": 2661659,
     "file": "downloads/retiring-theme-marvel.zip",
     "sets": 29
-  },
-  "Minecraft": {
-    "bytes": 1932644,
-    "file": "downloads/retiring-theme-minecraft.zip",
-    "sets": 27
   },
   "Miscellaneous": {
     "bytes": 277926,
@@ -140,14 +125,9 @@
     "sets": 4
   },
   "Ninjago": {
-    "bytes": 3626697,
+    "bytes": 1610573,
     "file": "downloads/retiring-theme-ninjago.zip",
-    "sets": 36
-  },
-  "One Piece": {
-    "bytes": 956796,
-    "file": "downloads/retiring-theme-one-piece.zip",
-    "sets": 10
+    "sets": 16
   },
   "Pokémon": {
     "bytes": 63722,
@@ -170,9 +150,9 @@
     "sets": 23
   },
   "Star Wars": {
-    "bytes": 61628,
+    "bytes": 4355848,
     "file": "downloads/retiring-theme-star-wars.zip",
-    "sets": 1
+    "sets": 61
   },
   "Technic": {
     "bytes": 3049026,
