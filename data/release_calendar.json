@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:04:42",
+  "generated_at": "2026-12-15T02:24:00",
   "months": {
     "2027-01": [
       {
@@ -1182,7 +1182,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -2214,7 +2214,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "BrickHeadz",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -3423,7 +3423,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "DUPLO®",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -3526,7 +3526,7 @@
           "https://www.lego.com/cdn/cs/set/assets/blt1a487aaeb2327c29/blta0a99830f2f0e510-72054_Lifestyle_Envr.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blted0b75e25574ba1f/blta0a99830f2f0e510-72054_Box5_v39_en-us.png"
         ],
-        "image": "https://www.lego.com/cdn/cs/set/assets/?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "image": "https://www.lego.com/cdn/cs/set/assets/blt7719b4ae94085c6c/72054_Prod.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
         "launch_date": "2027-01-01",
@@ -4160,7 +4160,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "DC",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4398,7 +4398,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4426,7 +4426,7 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Star Wars™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
       },
       {
@@ -4658,7 +4658,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -5190,7 +5190,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Technic™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]

@@ -14,6 +14,11 @@
     "file": "downloads/retiring-theme-bluey.zip",
     "sets": 5
   },
+  "Botanicals": {
+    "bytes": 2121692,
+    "file": "downloads/retiring-theme-botanicals.zip",
+    "sets": 25
+  },
   "BrickHeadz": {
     "bytes": 1422412,
     "file": "downloads/retiring-theme-brickheadz.zip",
@@ -29,10 +34,20 @@
     "file": "downloads/retiring-theme-classic.zip",
     "sets": 9
   },
+  "Creator": {
+    "bytes": 2548666,
+    "file": "downloads/retiring-theme-creator.zip",
+    "sets": 36
+  },
   "DC": {
     "bytes": 720847,
     "file": "downloads/retiring-theme-dc.zip",
     "sets": 9
+  },
+  "DREAMZzz": {
+    "bytes": 736269,
+    "file": "downloads/retiring-theme-dreamzzz.zip",
+    "sets": 7
   },
   "Disney": {
     "bytes": 3431964,
@@ -65,9 +80,9 @@
     "sets": 9
   },
   "Friends": {
-    "bytes": 4819020,
+    "bytes": 4719822,
     "file": "downloads/retiring-theme-friends.zip",
-    "sets": 46
+    "sets": 45
   },
   "Gabby's Dollhouse": {
     "bytes": 409532,
@@ -80,14 +95,14 @@
     "sets": 28
   },
   "Icons": {
-    "bytes": 3964827,
+    "bytes": 4456781,
     "file": "downloads/retiring-theme-icons.zip",
-    "sets": 45
+    "sets": 50
   },
   "Ideas": {
-    "bytes": 146022,
+    "bytes": 2055101,
     "file": "downloads/retiring-theme-ideas.zip",
-    "sets": 2
+    "sets": 24
   },
   "Jurassic": {
     "bytes": 1021499,
@@ -100,14 +115,19 @@
     "sets": 1
   },
   "Mario": {
-    "bytes": 1370860,
+    "bytes": 1453733,
     "file": "downloads/retiring-theme-mario.zip",
-    "sets": 14
+    "sets": 15
   },
   "Marvel": {
     "bytes": 2661659,
     "file": "downloads/retiring-theme-marvel.zip",
     "sets": 29
+  },
+  "Minecraft": {
+    "bytes": 1932644,
+    "file": "downloads/retiring-theme-minecraft.zip",
+    "sets": 27
   },
   "Miscellaneous": {
     "bytes": 277926,
@@ -125,14 +145,19 @@
     "sets": 4
   },
   "Ninjago": {
-    "bytes": 1610573,
+    "bytes": 3626697,
     "file": "downloads/retiring-theme-ninjago.zip",
-    "sets": 16
+    "sets": 36
+  },
+  "One Piece": {
+    "bytes": 956796,
+    "file": "downloads/retiring-theme-one-piece.zip",
+    "sets": 10
   },
   "Pokémon": {
-    "bytes": 63722,
+    "bytes": 1571343,
     "file": "downloads/retiring-theme-pokémon.zip",
-    "sets": 1
+    "sets": 20
   },
   "Powered Up": {
     "bytes": 386375,
@@ -145,19 +170,24 @@
     "sets": 2
   },
   "Speed Champions": {
-    "bytes": 1731213,
+    "bytes": 1581850,
     "file": "downloads/retiring-theme-speed-champions.zip",
-    "sets": 23
+    "sets": 21
   },
   "Star Wars": {
-    "bytes": 4355848,
+    "bytes": 4298426,
     "file": "downloads/retiring-theme-star-wars.zip",
-    "sets": 61
+    "sets": 60
   },
   "Technic": {
-    "bytes": 3049026,
+    "bytes": 3034283,
     "file": "downloads/retiring-theme-technic.zip",
     "sets": 38
+  },
+  "The Legend of Zelda": {
+    "bytes": 108799,
+    "file": "downloads/retiring-theme-the-legend-of-zelda.zip",
+    "sets": 1
   },
   "Wednesday": {
     "bytes": 174504,
