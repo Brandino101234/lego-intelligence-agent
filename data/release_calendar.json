@@ -1,26 +1,12 @@
 {
-  "generated_at": "2026-12-15T23:57:24",
+  "generated_at": "2026-12-17T11:23:00",
   "months": {
     "2027-01": [
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/bltcc74ec35f9af4196/blt4e5602ec5c085a5b-11096_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt3710712af20e8e2c/blt4e5602ec5c085a5b-11096_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt8f35acfc5b60ce6e/blt4e5602ec5c085a5b-11096_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt53611074d6b5594e/blt4e5602ec5c085a5b-11096_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt04be02865d286ec5/blt4e5602ec5c085a5b-11096_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt077ca685d713a4da/blt4e5602ec5c085a5b-11096_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt25e43f59de713ab6/blt4e5602ec5c085a5b-11096_WEB_SEC04_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blta1208cabef9363d1/blt4e5602ec5c085a5b-11096_WEB_SEC05_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt444f8b56f104e16b/blt4e5602ec5c085a5b-11096_WEB_SEC06_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt5fb53187c68223a7/blt4e5602ec5c085a5b-11096_Lifestyle_cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt7cde280d5ae297da/blt4e5602ec5c085a5b-11096_Lifestyle_build.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt7d9cfe065645729f/blt4e5602ec5c085a5b-11096_Lifestyle_envr.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt2081defa0080034f/blt4e5602ec5c085a5b-11096_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blta42ccb653ae8ae41/blt4e5602ec5c085a5b-11096_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -1182,7 +1168,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -1695,8 +1681,6 @@
           "https://www.lego.com/cdn/cs/set/assets/blt656e2c707bf7f91b/blt2712d663103b59cf-11394_Lifestyle_Envr_03.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blte5e3ed2a1baf26ab/blt2712d663103b59cf-11394_Lifestyle_Envr_04.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blt20c0c47c3a99194e/blt2712d663103b59cf-11394_Lifestyle_Envr_05.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt505c6b9dfc0dacda/blt2712d663103b59cf-11394_Lifestyle_Envr_07.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/bltf8b4442f1b3f8b5a/blt2712d663103b59cf-11394_Lifestyle_Envr_08.jpg",
           "https://www.lego.com/cdn/cs/set/assets/bltd7a7c0f482834c0b/blt2712d663103b59cf-11394_Box5_v39_en-us.png"
         ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt85b51e679e191e20/blt2712d663103b59cf-11394_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
@@ -2214,7 +2198,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "BrickHeadz",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -2889,7 +2873,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34101",
-        "theme": "Other",
+        "theme": "LEGO® Cutelings",
         "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
       },
       {
@@ -4160,7 +4144,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Art",
+        "theme": "Batman™",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4370,7 +4354,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4398,7 +4382,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4658,7 +4642,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Art",
+        "theme": "Star Wars™",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {

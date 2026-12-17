@@ -476,5 +476,25 @@
     "name": "Mini Poinsettias",
     "timestamp": "2026-12-09T01:42:28",
     "type": "gwp_ended"
+  },
+  {
+    "end_date": null,
+    "gwp_code": "40695",
+    "name": "Borgin and Burkes: Floo Network",
+    "qualifying_text": "Spend over $130 on Harry Potter™ to unlock this gift",
+    "timestamp": "2026-12-17T11:23:14",
+    "type": "gwp_started"
+  },
+  {
+    "gwp_code": "40904",
+    "name": "Festive Gingerbread Lantern",
+    "timestamp": "2026-12-17T11:23:14",
+    "type": "gwp_ended"
+  },
+  {
+    "gwp_code": "5009325",
+    "name": "The Simpsons Living Room",
+    "timestamp": "2026-12-17T11:23:14",
+    "type": "gwp_ended"
   }
 ]
