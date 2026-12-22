@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:14:45",
+  "generated_at": "2026-12-22T12:33:17",
   "months": {
     "2027-01": [
       {
@@ -393,7 +393,7 @@
         "pieces": 482,
         "price": "$39.99",
         "set_num": "40994",
-        "theme": "DC",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/batman-figures-10th-anniversary-40994"
       },
       {
@@ -1969,7 +1969,7 @@
         "pieces": 380,
         "price": "$24.99",
         "set_num": "40992",
-        "theme": "Harry Potter™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/harry-draco-and-hagrid-figures-40992"
       },
       {
@@ -2537,6 +2537,38 @@
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
         "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blta3ae19b34cc38f7d/bltbf098ae708bd3076-43036_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt06bb1c52d08497d4/bltbf098ae708bd3076-43036_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltf1188b4490fda630/bltbf098ae708bd3076-43036_WEB_PRI_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt8c069cfdc6ef9162/bltbf098ae708bd3076-43036_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt0e7085cec47a9cc3/bltbf098ae708bd3076-43036_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt044ad502cafd391f/bltbf098ae708bd3076-43036_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt7be831d39aecb879/bltbf098ae708bd3076-43036_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt47230004bc35c814/bltbf098ae708bd3076-43036_Lifestyle_cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltb783a84531fd87dc/bltbf098ae708bd3076-43036_Lifestyle_cons_2.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt672075a592654c6d/bltbf098ae708bd3076-43036_Lifestyle_build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt440f4579e015ed1f/bltbf098ae708bd3076-43036_Lifestyle_build_A.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltaa5dd73e4c745b3c/bltbf098ae708bd3076-43036_Lifestyle_build_B.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt0ff32a6894b1ccd6/bltbf098ae708bd3076-43036_Lifestyle_build_C.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blteb590366576cb18d/bltbf098ae708bd3076-43036_Lifestyle_envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt8290446c8073093a/bltbf098ae708bd3076-43036_Box5_v39_en-us.png"
+        ],
+        "image": "https://www.lego.com/cdn/cs/set/assets/blta3ae19b34cc38f7d/bltbf098ae708bd3076-43036_Prod.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
+        "launch_date": "2027-01-01",
+        "name": "Lamine Yamal – Soccer Highlights",
+        "pieces": 430,
+        "price": "$29.99",
+        "set_num": "43036",
+        "theme": "LEGO® Editions",
+        "url": "https://www.lego.com/en-us/product/lamine-yamal-soccer-highlights-43036"
+      },
+      {
+        "availability_status": "B_COMING_SOON_AT_DATE",
+        "availability_text": "Coming soon on January 1, 2027",
+        "future_gwp": null,
+        "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/blt354032f6b38fc8cd/bltad8986e0b9e2c46a-71875_Prod.png",
           "https://www.lego.com/cdn/cs/set/assets/bltd10cadc620df9ac3/bltad8986e0b9e2c46a-71875_boxprod_v39_en-us.png",
           "https://www.lego.com/cdn/cs/set/assets/blt269f4082de7d5ff0/bltad8986e0b9e2c46a-71875_Back_01_02.png",
@@ -2846,7 +2878,7 @@
           "https://www.lego.com/cdn/cs/set/assets/blt7fbfedc127b7022f/blt7e6ea430aa3791e7-67003_Lifestyle_Envr.jpg",
           "https://www.lego.com/cdn/cs/set/assets/bltddbac6b82a6c1283/blt7e6ea430aa3791e7-67003_Box5_v29_en-us.png"
         ],
-        "image": "https://www.lego.com/cdn/cs/set/assets/?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
+        "image": "https://www.lego.com/cdn/cs/set/assets/blte24deabbd9faf9ec/blt7e6ea430aa3791e7-67003_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
         "launch_date": "2027-01-01",
@@ -3449,7 +3481,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "Disney™",
+        "theme": "DUPLO®",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -4396,7 +4428,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4424,7 +4456,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4684,7 +4716,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -4725,6 +4757,7 @@
         "future_gwp": null,
         "gallery_images": [
           "https://www.lego.com/cdn/cs/set/assets/bltd6a4a09122643622/blte88d6e537681ce86-11519_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt51def2ae1dc7b444/blte88d6e537681ce86-11519_Box1_v39_en-us.png",
           "https://www.lego.com/cdn/cs/set/assets/bltdd9267ceab38a304/blte88d6e537681ce86-11519_Lifestyle_Envr_02.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blt29c41f8ae95c6ea8/blte88d6e537681ce86-11519_WEB_SEC02_NOBG.png",
           "https://www.lego.com/cdn/cs/set/assets/bltd4a06eb22a68e2f5/blte88d6e537681ce86-11519_WEB_SEC03_NOBG.png",
@@ -4734,7 +4767,8 @@
           "https://www.lego.com/cdn/cs/set/assets/blt9ef03b3a8cad0081/blte88d6e537681ce86-11519_Lifestyle_Build_06.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blt35adb0b2be419180/blte88d6e537681ce86-11519_Lifestyle_Build_05.jpg",
           "https://www.lego.com/cdn/cs/set/assets/blt0065013583e1ec87/blte88d6e537681ce86-11519_Lifestyle_Build_04.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/bltfdc8b4bc401f2844/blte88d6e537681ce86-11519_Lifestyle_Envr_04.jpg"
+          "https://www.lego.com/cdn/cs/set/assets/bltfdc8b4bc401f2844/blte88d6e537681ce86-11519_Lifestyle_Envr_04.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt4c0002e027812e62/blte88d6e537681ce86-11519_Box5_v39_en-us.png"
         ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt40c7203f71f6193b/blte88d6e537681ce86-11519_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": true,
@@ -5216,7 +5250,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Technic™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
