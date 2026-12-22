@@ -15,7 +15,7 @@ from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from lego_common import DATA_DIR, load_json
+from lego_common import DATA_DIR, load_json, theme_group_key
 
 ROOT = Path(__file__).resolve().parent
 SITE_DIR = ROOT / "site"
@@ -94,7 +94,8 @@ def render_calendar(calendar: dict, today: date) -> tuple[str, str]:
     ordered_keys = sorted(k for k in months if k != "TBA") + (["TBA"] if "TBA" in months else [])
     rows = []
     for month_key in ordered_keys:
-        entries = months[month_key]
+        # Grouped by theme so each theme's sets sit together.
+        entries = sorted(months[month_key], key=theme_group_key)
         name, year = month_label(month_key)
         cards = []
         for e in entries:

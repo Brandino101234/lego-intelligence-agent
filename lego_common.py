@@ -197,3 +197,19 @@ def parse_flexible_date(raw: str) -> date | None:
         except ValueError:
             continue
     return None
+
+
+def theme_label(theme: str | None) -> str:
+    """Theme name without the LEGO prefix and trademark symbols, e.g.
+    "LEGO SMART Play" -> "SMART Play", "Star Wars\u2122" -> "Star Wars"."""
+    cleaned = (theme or "").replace("\u00ae", "").replace("\u2122", "").strip()
+    if cleaned.upper().startswith("LEGO "):
+        cleaned = cleaned[5:].strip()
+    return cleaned or "Uncategorized"
+
+
+def theme_group_key(entry: dict) -> tuple[str, str]:
+    """Sort key for the release calendar: themes A-Z, then set name A-Z.
+    Shared by the dashboard and the monthly image zips so both list sets in
+    the same order."""
+    return theme_label(entry.get("theme")).casefold(), (entry.get("name") or "").casefold()

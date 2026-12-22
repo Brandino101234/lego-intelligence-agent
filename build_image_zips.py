@@ -46,7 +46,7 @@ from pathlib import Path
 import requests
 from PIL import Image
 
-from lego_common import DATA_DIR, HEADERS, load_json, save_json, upsize_lego_image_url
+from lego_common import DATA_DIR, HEADERS, load_json, save_json, theme_group_key, theme_label, upsize_lego_image_url
 
 ROOT = Path(__file__).resolve().parent
 DOWNLOADS_DIR = ROOT / "site" / "downloads"
@@ -78,7 +78,7 @@ def build_month_zip(month: str, entries: list[dict]) -> dict | None:
     DOWNLOADS_DIR.mkdir(parents=True, exist_ok=True)
     zip_path = DOWNLOADS_DIR / f"{month}.zip"
 
-    entries = sorted(entries, key=lambda e: e.get("launch_date") or "")
+    entries = sorted(entries, key=theme_group_key)
     sets_added, images_added = 0, 0
 
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
@@ -87,7 +87,11 @@ def build_month_zip(month: str, entries: list[dict]) -> dict | None:
             if not gallery:
                 continue
 
-            folder = f"{e.get('set_num', 'unknown')} {sanitize_filename(e.get('name', ''))}"
+            # Theme first, so an unzipped month sorts into theme groups.
+            folder = (
+                f"{sanitize_filename(theme_label(e.get('theme')))} - "
+                f"{sanitize_filename(e.get('name', ''))} ({e.get('set_num', 'unknown')})"
+            )
             set_had_image = False
             for i, image_url in enumerate(gallery, start=1):
                 url = upsize_lego_image_url(image_url, size=ZIP_IMAGE_SIZE, quality=ZIP_IMAGE_QUALITY)
