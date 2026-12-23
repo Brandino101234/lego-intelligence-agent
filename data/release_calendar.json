@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-22T21:12:39",
+  "generated_at": "2026-12-23T12:11:08",
   "months": {
     "2027-01": [
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [],
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltcc74ec35f9af4196/blt4e5602ec5c085a5b-11096_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt3710712af20e8e2c/blt4e5602ec5c085a5b-11096_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt8f35acfc5b60ce6e/blt4e5602ec5c085a5b-11096_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt53611074d6b5594e/blt4e5602ec5c085a5b-11096_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt04be02865d286ec5/blt4e5602ec5c085a5b-11096_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt077ca685d713a4da/blt4e5602ec5c085a5b-11096_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt25e43f59de713ab6/blt4e5602ec5c085a5b-11096_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blta1208cabef9363d1/blt4e5602ec5c085a5b-11096_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt444f8b56f104e16b/blt4e5602ec5c085a5b-11096_WEB_SEC06_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5fb53187c68223a7/blt4e5602ec5c085a5b-11096_Lifestyle_cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7cde280d5ae297da/blt4e5602ec5c085a5b-11096_Lifestyle_build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7d9cfe065645729f/blt4e5602ec5c085a5b-11096_Lifestyle_envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt2081defa0080034f/blt4e5602ec5c085a5b-11096_Box5_v39_en-us.png"
+        ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blta42ccb653ae8ae41/blt4e5602ec5c085a5b-11096_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -379,7 +393,7 @@
         "pieces": 482,
         "price": "$39.99",
         "set_num": "40994",
-        "theme": "BrickHeadz",
+        "theme": "DC",
         "url": "https://www.lego.com/en-us/product/batman-figures-10th-anniversary-40994"
       },
       {
@@ -829,7 +843,21 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [],
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/blt515862e9c0afa735/blt877f233bcc827156-31395_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blteb6f18416979e405/blt877f233bcc827156-31395_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt4613d8bf32b17b2b/blt877f233bcc827156-31395_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltaae7d0f27fdc6482/blt877f233bcc827156-31395_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/bltfeaf6c14f2802006/blt877f233bcc827156-31395_WEB_SEC08_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt76ca7ea191b7b8c8/blt877f233bcc827156-31395_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt8c505dd548ebedc5/blt877f233bcc827156-31395_Lifestyle_Cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt2490fa9d47cd7e1c/blt877f233bcc827156-31395_Lifestyle_Cons_02.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt05c6193d068e834e/blt877f233bcc827156-31395_Lifestyle_Build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt70fcde2ad7869af2/blt877f233bcc827156-31395_Lifestyle_Envr_A.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt0f5bf72a724c494a/blt877f233bcc827156-31395_Lifestyle_Envr_B.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/bltac0bc31b61532f01/blt877f233bcc827156-31395_Lifestyle_Envr_C.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt83d5a8a998ffd8b4/blt877f233bcc827156-31395_Box5_v39_en-us.png"
+        ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt1c0ca88ba6d59494/blt877f233bcc827156-31395_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -1154,7 +1182,7 @@
         "pieces": 97,
         "price": "$19.99",
         "set_num": "43315",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/elsa-and-the-nokks-adventure-43315"
       },
       {
@@ -2919,7 +2947,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34101",
-        "theme": "LEGO® Cutelings",
+        "theme": "Other",
         "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
       },
       {
@@ -4190,7 +4218,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Batman™",
+        "theme": "DC",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4688,7 +4716,7 @@
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -4743,8 +4771,8 @@
           "https://www.lego.com/cdn/cs/set/assets/blt4c0002e027812e62/blte88d6e537681ce86-11519_Box5_v39_en-us.png"
         ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt40c7203f71f6193b/blte88d6e537681ce86-11519_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
-        "insiders_early_access": true,
-        "insiders_early_access_text": "LEGO® Insiders Early Access 01/01 - 01/03.",
+        "insiders_early_access": false,
+        "insiders_early_access_text": null,
         "launch_date": "2027-01-04",
         "name": "Wild Orchid",
         "pieces": 606,
