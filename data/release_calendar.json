@@ -1,12 +1,26 @@
 {
-  "generated_at": "2026-12-27T11:58:21",
+  "generated_at": "2026-12-27T21:18:44",
   "months": {
     "2027-01": [
       {
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [],
+        "gallery_images": [
+          "https://www.lego.com/cdn/cs/set/assets/bltcc74ec35f9af4196/blt4e5602ec5c085a5b-11096_Prod.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt3710712af20e8e2c/blt4e5602ec5c085a5b-11096_boxprod_v39_en-us.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt8f35acfc5b60ce6e/blt4e5602ec5c085a5b-11096_ecomBuildDim_02.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt53611074d6b5594e/blt4e5602ec5c085a5b-11096_WEB_SEC01_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt04be02865d286ec5/blt4e5602ec5c085a5b-11096_WEB_SEC02_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt077ca685d713a4da/blt4e5602ec5c085a5b-11096_WEB_SEC03_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt25e43f59de713ab6/blt4e5602ec5c085a5b-11096_WEB_SEC04_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blta1208cabef9363d1/blt4e5602ec5c085a5b-11096_WEB_SEC05_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt444f8b56f104e16b/blt4e5602ec5c085a5b-11096_WEB_SEC06_NOBG.png",
+          "https://www.lego.com/cdn/cs/set/assets/blt5fb53187c68223a7/blt4e5602ec5c085a5b-11096_Lifestyle_cons.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7cde280d5ae297da/blt4e5602ec5c085a5b-11096_Lifestyle_build.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt7d9cfe065645729f/blt4e5602ec5c085a5b-11096_Lifestyle_envr.jpg",
+          "https://www.lego.com/cdn/cs/set/assets/blt2081defa0080034f/blt4e5602ec5c085a5b-11096_Box5_v39_en-us.png"
+        ],
         "image": "https://www.lego.com/cdn/cs/set/assets/blta42ccb653ae8ae41/blt4e5602ec5c085a5b-11096_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -379,7 +393,7 @@
         "pieces": 482,
         "price": "$39.99",
         "set_num": "40994",
-        "theme": "BrickHeadz",
+        "theme": "DC",
         "url": "https://www.lego.com/en-us/product/batman-figures-10th-anniversary-40994"
       },
       {
@@ -2198,7 +2212,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "Disney™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -3148,18 +3162,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/bltd5e649c4dd1ebc85/bltc8620f4b8633d691-11536_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt98b5663c414667aa/bltc8620f4b8633d691-11536_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltf496aeaa7ff6bcc3/bltc8620f4b8633d691-11536_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt2496ea303df23bb6/bltc8620f4b8633d691-11536_WEB_PRI_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt118dce0187f4d528/bltc8620f4b8633d691-11536_ecomBuildDim_01.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt199135a8c184deda/bltc8620f4b8633d691-11536_Lifestyle_envr.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blteacc666f4521c824/bltc8620f4b8633d691-11536_Lifestyle_cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt32770bd83005623c/bltc8620f4b8633d691-11536_Lifestyle_cons_2.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt2415cb4748c66a39/bltc8620f4b8633d691-11536_Lifestyle_build.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt121ccb8ec4ef2b50/bltc8620f4b8633d691-11536_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt1dece3f1a1d25e3e/bltc8620f4b8633d691-11536_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -4204,7 +4207,7 @@
         "pieces": 1849,
         "price": "$169.99",
         "set_num": "67012",
-        "theme": "Batman™",
+        "theme": "DC",
         "url": "https://www.lego.com/en-us/product/the-joker-wall-art-comic-cover-67012"
       },
       {
@@ -4442,7 +4445,7 @@
         "pieces": 97,
         "price": "$9.99",
         "set_num": "43309",
-        "theme": "Disney™",
+        "theme": "Frozen",
         "url": "https://www.lego.com/en-us/product/twirling-olaf-bruni-43309"
       },
       {
@@ -4695,14 +4698,14 @@
         "future_gwp": null,
         "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt72c6294e4df5e58c/blt9a03b85917ffc00a-75467_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
-        "insiders_early_access": false,
-        "insiders_early_access_text": null,
+        "insiders_early_access": true,
+        "insiders_early_access_text": "LEGO® Insiders Early Access 01/01 - 01/03.",
         "launch_date": "2027-01-04",
         "name": "A New Hope Movie Poster",
         "pieces": 3209,
         "price": "$299.99",
         "set_num": "75467",
-        "theme": "Star Wars™",
+        "theme": "Art",
         "url": "https://www.lego.com/en-us/product/a-new-hope-movie-poster-75467"
       },
       {
@@ -5119,15 +5122,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on March 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/blt40c7906958b37929/bltf2cb3dd3e72e5ae5-77268_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blted84fb1a51222c3b/bltf2cb3dd3e72e5ae5-77268_boxprod_v29.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt061bc770ff4c099a/bltf2cb3dd3e72e5ae5-77268_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt6a44ccfa33ff2725/bltf2cb3dd3e72e5ae5-77268_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt8c6d22955d615aaf/bltf2cb3dd3e72e5ae5-77268_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt7f63601cb1fa2f3f/bltf2cb3dd3e72e5ae5-77268_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt3dd1c0e98f6f0817/bltf2cb3dd3e72e5ae5-77268_Box5_v29.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt0da1aecf79651987/bltf2cb3dd3e72e5ae5-77268_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -5143,15 +5138,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on March 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/bltf0c33672af62cc1a/blt0b2813e9e44b5a45-77275_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt28e621c5c9094bc8/blt0b2813e9e44b5a45-77275_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt81890851af2ba358/blt0b2813e9e44b5a45-77275_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt4dee09c6897755ae/blt0b2813e9e44b5a45-77275_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt50ee7cc130ec5d5b/blt0b2813e9e44b5a45-77275_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt75e1beccca2131f1/blt0b2813e9e44b5a45-77275_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltc39122fab0f87d66/blt0b2813e9e44b5a45-77275_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt4ed54c9b906beead/blt0b2813e9e44b5a45-77275_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -5167,15 +5154,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on March 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/bltc4a206059a4e9cf7/bltce17bad337221a0d-77273_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltf458d75b978fbebe/bltce17bad337221a0d-77273_boxprod_v29.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt45a4f1f4bafb314d/bltce17bad337221a0d-77273_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt11c543cbd1dfba76/bltce17bad337221a0d-77273_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt68e00d858af1355f/bltce17bad337221a0d-77273_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltbe6d4d9c6ad7abe5/bltce17bad337221a0d-77273_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltf6d97b6e5a2596a3/bltce17bad337221a0d-77273_Box5_v29.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/bltdc90ea18841043d2/bltce17bad337221a0d-77273_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -5191,16 +5170,7 @@
         "availability_status": "A_PRE_ORDER_FOR_DATE",
         "availability_text": "Pre-order this item today, it will ship from March 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/blta1b89bd1a1095840/blt07fb099a7889e79a-43332_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltf86b0605d7efc115/blt07fb099a7889e79a-43332_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltac23257f283ffa3e/blt07fb099a7889e79a-43332_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt7ae0f250988948e7/blt07fb099a7889e79a-43332_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt1ae1d2f21f4a504a/blt07fb099a7889e79a-43332_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt986c4918114b3ab3/blt07fb099a7889e79a-43332_WEB_SEC04_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt226bd915bc9cef02/blt07fb099a7889e79a-43332_WEB_SEC05_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltbe79c9aba60313a4/blt07fb099a7889e79a-43332_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/bltd9b3dad3288da7c6/blt07fb099a7889e79a-43332_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -5218,16 +5188,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on April 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/blt3b17e5aa17e04a64/blt2d759c3caa2f948f-71055_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt662db39f9937b475/blt2d759c3caa2f948f-71055_boxprod_v110.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltdaa648d805b44dfd/blt2d759c3caa2f948f-71055_WEB_PRI_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltfb2c1bfca2b0befd/blt2d759c3caa2f948f-71055_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blte22b2809e91a4af9/blt2d759c3caa2f948f-71055_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt35817e463ee5c0f7/blt2d759c3caa2f948f-71055_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt8288386d395c4501/blt2d759c3caa2f948f-71055_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt2443d4cea88e6791/blt2d759c3caa2f948f-71055_Box5_v111.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt95370c4c4038b4d0/blt2d759c3caa2f948f-71055_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -5236,7 +5197,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Minifigures",
+        "theme": "Technic™",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
