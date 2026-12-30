@@ -25,9 +25,9 @@
     "sets": 18
   },
   "City": {
-    "bytes": 3247018,
+    "bytes": 3173102,
     "file": "downloads/retiring-theme-city.zip",
-    "sets": 46
+    "sets": 45
   },
   "Classic": {
     "bytes": 736132,
@@ -50,9 +50,9 @@
     "sets": 3
   },
   "Disney": {
-    "bytes": 2843471,
+    "bytes": 3044271,
     "file": "downloads/retiring-theme-disney.zip",
-    "sets": 35
+    "sets": 36
   },
   "Duplo": {
     "bytes": 3247546,
@@ -120,12 +120,12 @@
     "sets": 13
   },
   "Marvel": {
-    "bytes": 2395635,
+    "bytes": 2480053,
     "file": "downloads/retiring-theme-marvel.zip",
-    "sets": 26
+    "sets": 27
   },
   "Minecraft": {
-    "bytes": 1221806,
+    "bytes": 1224460,
     "file": "downloads/retiring-theme-minecraft.zip",
     "sets": 18
   },
