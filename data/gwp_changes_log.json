@@ -502,5 +502,13 @@
     "name": "Borgin and Burkes: Floo Network",
     "timestamp": "2026-12-26T20:25:25",
     "type": "gwp_ended"
+  },
+  {
+    "end_date": null,
+    "gwp_code": "50029",
+    "name": "Ticket Booth",
+    "qualifying_text": "Spend over $200 to unlock this gift",
+    "timestamp": "2027-01-01T13:19:27",
+    "type": "gwp_started"
   }
 ]
