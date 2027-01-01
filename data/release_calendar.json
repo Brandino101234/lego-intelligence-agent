@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:49:10",
+  "generated_at": "2026-12-31T22:17:49",
   "months": {
     "2027-01": [
       {
@@ -1215,22 +1215,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/bltad332dc1bd0e1994/blt06df6e6dd5e0467f-67004_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt43208d885cee2eed/blt06df6e6dd5e0467f-67004_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt8e21c798d40d9017/blt06df6e6dd5e0467f-67004_WEB_Lineup_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltb5859351a1479312/blt06df6e6dd5e0467f-67004_WEB_PRI_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt5891ed91d2e31fb2/blt06df6e6dd5e0467f-67004_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt6048bbd662c8da8f/blt06df6e6dd5e0467f-67004_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt8fe5ba230ea2533b/blt06df6e6dd5e0467f-67004_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt1a3f11ece298a9a9/blt06df6e6dd5e0467f-67004_Lifestyle_Cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt5c782feed18ad230/blt06df6e6dd5e0467f-67004_Lifestyle_Cons_2.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt404fef46b2c47745/blt06df6e6dd5e0467f-67004_Lifestyle_Build.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt1538f60572edfe4b/blt06df6e6dd5e0467f-67004_76334_76343_Lifestyle_Envr_1.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt85a418878fb448f5/blt06df6e6dd5e0467f-67004_76334_76343_Lifestyle_Envr_2.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt669f5ea8525b9f3a/blt06df6e6dd5e0467f-67004_Lifestyle_Envr.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt38c79865ad6d94c1/blt06df6e6dd5e0467f-67004_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/bltdc03047ad2345c7d/blt06df6e6dd5e0467f-67004_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -1969,7 +1954,7 @@
         "pieces": 380,
         "price": "$24.99",
         "set_num": "40992",
-        "theme": "Harry Potter™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/harry-draco-and-hagrid-figures-40992"
       },
       {
@@ -2212,7 +2197,7 @@
         "pieces": 333,
         "price": "$24.99",
         "set_num": "40993",
-        "theme": "Disney™",
+        "theme": "BrickHeadz",
         "url": "https://www.lego.com/en-us/product/hula-stitch-experiment-626-40993"
       },
       {
@@ -2248,22 +2233,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/blt6d9f60f8417f6151/blte54a64d47d05ccfb-60539_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt9a2a57a889a2f4cc/blte54a64d47d05ccfb-60539_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltf991f6666108723d/blte54a64d47d05ccfb-60539_WEB_PRI_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt8e50ce19e661f227/blte54a64d47d05ccfb-60539_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltcb860072007c415e/blte54a64d47d05ccfb-60539_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blte86fd685c265d6fa/blte54a64d47d05ccfb-60539_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt6f079bc2ffd96cd2/blte54a64d47d05ccfb-60539_WEB_SEC04_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blta7f5a9cb506be4e9/blte54a64d47d05ccfb-60539_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltbfa7508a88ea0fb7/blte54a64d47d05ccfb-60539_Lifestyle_Cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt616066bdac0d296c/blte54a64d47d05ccfb-60539_Lifestyle_Cons_02.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt021c3380a7c4a81c/blte54a64d47d05ccfb-60539_Lifestyle_Cons_03.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt67259e865fb91921/blte54a64d47d05ccfb-60539_Lifestyle_Build.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/bltc58daac22e82ba5d/blte54a64d47d05ccfb-60539_Lifestyle_Envr.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/bltbeceb4a2e74a7a19/blte54a64d47d05ccfb-60539_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blte24ea642649c1cca/blte54a64d47d05ccfb-60539_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -2947,7 +2917,7 @@
         "pieces": 146,
         "price": "$19.99",
         "set_num": "34101",
-        "theme": "LEGO® Cutelings",
+        "theme": "Other",
         "url": "https://www.lego.com/en-us/product/melodii-music-unicorn-34101"
       },
       {
@@ -3105,21 +3075,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/blt56bfa2023ba27c13/blt30597c27aeebb339-31404_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltdd465410e7d57ad1/blt30597c27aeebb339-31404_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/blta74f3339cc0c8aee/blt30597c27aeebb339-31404_WEB_PRI_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blte148b3e6e57488cb/blt30597c27aeebb339-31404_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt6af788b1ee2c8072/blt30597c27aeebb339-31404_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blta0bb3c872712a9f2/blt30597c27aeebb339-31404_WEB_SEC06_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt72464b270012c110/blt30597c27aeebb339-31404_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt588ed273d0ad8766/blt30597c27aeebb339-31404_Lifestyle_cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt062ebd1078714e0f/blt30597c27aeebb339-31404_Lifestyle_build.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt49c3f068606c6f83/blt30597c27aeebb339-31404_Lifestyle_envr_A.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/bltf63db3d7b673569a/blt30597c27aeebb339-31404_Lifestyle_envr_B.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt859ddacae6332383/blt30597c27aeebb339-31404_Lifestyle_envr_C.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blte78618487bc686fc/blt30597c27aeebb339-31404_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt30e3967dff601d41/blt30597c27aeebb339-31404_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -3481,7 +3437,7 @@
         "pieces": 40,
         "price": "$29.99",
         "set_num": "11088",
-        "theme": "Disney™",
+        "theme": "DUPLO®",
         "url": "https://www.lego.com/en-us/product/princess-belle-in-the-enchanted-castle-11088"
       },
       {
@@ -3898,22 +3854,7 @@
         "availability_status": "B_COMING_SOON_AT_DATE",
         "availability_text": "Coming soon on January 1, 2027",
         "future_gwp": null,
-        "gallery_images": [
-          "https://www.lego.com/cdn/cs/set/assets/blteac49a829c061170/blt8b25f8ae5ae94ee7-34106_Prod.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltec8ebf562d6c9ad9/blt8b25f8ae5ae94ee7-34106_boxprod_v39_en-us.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltde82ba96352e2cdd/blt8b25f8ae5ae94ee7-34106_WEB_PRI_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/bltb5ce2f73f1bee496/blt8b25f8ae5ae94ee7-34106_WEB_SEC01_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt7202a75bbce8388e/blt8b25f8ae5ae94ee7-34106_WEB_SEC02_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt738235d74ca17b99/blt8b25f8ae5ae94ee7-34106_WEB_SEC03_NOBG.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt5d2ff39bd12f5b61/blt8b25f8ae5ae94ee7-34106_ecomBuildDim_02.png",
-          "https://www.lego.com/cdn/cs/set/assets/blt21b69ceded1643be/blt8b25f8ae5ae94ee7-34106_Lifestyle_Cons.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/bltb551d7da6943663b/blt8b25f8ae5ae94ee7-34106_Lifestyle_Cons_03.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blte7f1cb6581cf7b16/blt8b25f8ae5ae94ee7-34106_Lifestyle_Cons_04.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt4a74f51023a134c8/blt8b25f8ae5ae94ee7-34106_Lifestyle_Cons_05.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt95c7aea3d83244bd/blt8b25f8ae5ae94ee7-34106_Lifestyle_Build.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt451b4fb077ea124d/blt8b25f8ae5ae94ee7-34106_Lifestyle_Envr.jpg",
-          "https://www.lego.com/cdn/cs/set/assets/blt0674bbd142765557/blt8b25f8ae5ae94ee7-34106_Box5_v39_en-us.png"
-        ],
+        "gallery_images": [],
         "image": "https://www.lego.com/cdn/cs/set/assets/blt44ac41f497fdb6bf/blt8b25f8ae5ae94ee7-34106_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=320&height=320&dpr=1",
         "insiders_early_access": false,
         "insiders_early_access_text": null,
@@ -4428,7 +4369,7 @@
         "pieces": 98,
         "price": "$9.99",
         "set_num": "43308",
-        "theme": "Frozen",
+        "theme": "Disney™",
         "url": "https://www.lego.com/en-us/product/twirling-elsa-snowgies-43308"
       },
       {
@@ -4484,7 +4425,7 @@
         "pieces": 981,
         "price": "$99.99",
         "set_num": "75482",
-        "theme": "Star Wars™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/up-scaled-luke-skywalker-minifigure-75482"
       },
       {
@@ -5240,7 +5181,7 @@
         "pieces": 36,
         "price": "$4.99",
         "set_num": "71055",
-        "theme": "Technic™",
+        "theme": "Minifigures",
         "url": "https://www.lego.com/en-us/product/f1-collectible-race-cars-series-2-71055"
       }
     ]
